@@ -3809,6 +3809,15 @@
         "EventFolderName": "Event.S243v3LTE",
         "Subtitle": "TRI-HARD",
         "Description": "Complete Challenges to unlock the Fennec Decal KawaiiStickers, the animated Universal Decal Fizz Forward, the Best Buds Goal Explosion, a new Topper and five Titles."
+      },
+      {
+        "StartTime": 1796144400,
+        "EndTime": 1797264000,
+        "BackgroundImageURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/rl_season-rush_event-screen.jpg",
+        "BackgroundLogoURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/rl_season-rush_event-screen_logo.png",
+        "EventFolderName": "Event.NovemberSeasonRush(Season24)",
+        "Subtitle": "Boost Your Rocket Pass",
+        "Description": "Season Rush offers a chance to climb the Rocket Pass Tiers at supersonic speed! Complete Season Rush Challenges and level up while you race your way to the Pro Tiers."
       }
     ]
   },
@@ -3848,6 +3857,20 @@
   "ItemShopNotificationsConfig": {
     "Class": "ItemShopNotificationsConfig_TA",
     "bItemShopNotificationsEnabled": "true"
+  },
+  "EngagementEventsConfig": {
+    "Class": "EngagementEventsConfig_TA",
+    "bEngagementEventIconsEnabled": "true",
+    "Events": [
+      {
+        "Description": "Double XP",
+        "EventTypes": [
+          "EngagementEventType_DoubleXP"
+        ],
+        "EpochStartTime": 1796144400,
+        "EpochEndTime": 1797264000
+      }
+    ]
   },
   "EulaConfig": {
     "Class": "EulaConfig_TA",
