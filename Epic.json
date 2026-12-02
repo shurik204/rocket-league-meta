@@ -6835,6 +6835,14 @@
       {
         "Name": "Noseph_WithoutYou",
         "ExternalUrl": "https://open.spotify.com/track/6uJfYZjiSIlDkNSij471kY"
+      },
+      {
+        "Name": "GracieVanBrunt_HOURGLASS_RLedit",
+        "ExternalUrl": "https://open.spotify.com/track/0wejZszJesttJYEkgkpFWb"
+      },
+      {
+        "Name": "GracieVanBrunt_HOURGLASS",
+        "ExternalUrl": "https://open.spotify.com/track/0wejZszJesttJYEkgkpFWb"
       }
     ]
   },
@@ -7600,6 +7608,8 @@
       "MX_OST_Season24.THIRST_NEVERLEAVEU_RLedit",
       "MX_OST_Season24.Typhon_GoNuts",
       "MX_OST_Season24.Typhon_GoNuts_RLedit",
+      "MX_OST_Season24.GracieVanBrunt_HOURGLASS",
+      "MX_OST_Season24.GracieVanBrunt_HOURGLASS_RLedit",
       "MX_OST_Season24.kid_akio_cagescriptera",
       "MX_OST_Season24.kid_akio_cagescriptera_RLedit",
       "MX_OST_Season24.Noseph_WithoutYou",
@@ -7811,11 +7821,11 @@
     "Theme": {
       "TitleTracks": [
         {
-          "Track": "AkSoundCue'MX_OST_Season24.Noseph_WithoutYou_RLedit'",
-          "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.Noseph_WithoutYou'"
+          "Track": "AkSoundCue'MX_OST_Season24.GracieVanBrunt_HOURGLASS_RLedit'",
+          "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.GracieVanBrunt_HOURGLASS'"
         }
       ],
-      "NeverPlayInFirstTracklist": "AkSoundCue'MX_OST_Season24.Noseph_WithoutYou'",
+      "NeverPlayInFirstTracklist": "AkSoundCue'MX_OST_Season24.GracieVanBrunt_HOURGLASS'",
       "DefaultIcon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.Duumu_Blinded'",
       "KonamiCode": {
         "Track": "AkSoundCue'MX_MainMenu.MX_AdamBurgess_SARPBCTheme'",
@@ -7842,6 +7852,10 @@
             {
               "Track": "AkSoundCue'MX_OST_Season24.Typhon_GoNuts'",
               "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.Typhon_GoNuts'"
+            },
+            {
+              "Track": "AkSoundCue'MX_OST_Season24.GracieVanBrunt_HOURGLASS'",
+              "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.GracieVanBrunt_HOURGLASS'"
             },
             {
               "Track": "AkSoundCue'MX_OST_Season24.kid_akio_cagescriptera'",
@@ -21495,6 +21509,14 @@
       {
         "KeyName": "PrimeUpdate60_1_D6612DFFF6838FD11E21ABED19E40B97",
         "Content": "N5sx0PjNZEprDgdUu4aITijnZ+dD8JVgLbmqX5K1ow4="
+      },
+      {
+        "KeyName": "PrimeUpdate60_1_A4B37FEEDD43CBA47E89015612B7FBCF",
+        "Content": "jIJAHSEBOY5ohZ7TSuUaQqsal393YfUE59+W03btZrw="
+      },
+      {
+        "KeyName": "PrimeUpdate60_1_EE806804DE532DA03B291E1B15EB548E",
+        "Content": "v0yBTpON1AbXzet7FriY321XvTSaZPLOpvtYvp3fVyI="
       }
     ]
   },
@@ -22190,6 +22212,30 @@
         "Section": "wheel_bluesteel_SE_Inverted_PA",
         "Key": "Label",
         "Value": "Dimonix: Inverted"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicTitle",
+        "Key": "GracieVanBrunt_HOURGLASS",
+        "Value": "HOURGLASS"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicArtist",
+        "Key": "GracieVanBrunt_HOURGLASS",
+        "Value": "Gracie Van Brunt"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicTitle",
+        "Key": "GracieVanBrunt_HOURGLASS_RLedit",
+        "Value": "HOURGLASS"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicArtist",
+        "Key": "GracieVanBrunt_HOURGLASS_RLedit",
+        "Value": "Gracie Van Brunt"
       },
       {
         "Package": "TAGame",
