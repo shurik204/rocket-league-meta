@@ -17287,6 +17287,16 @@
         "ID": "Pentathlon_24_SuperSonicLegend_2",
         "Category": "AutoTour_CompletedSuperSonicLegend_2",
         "Text": "S24 {Legend} Pentathlon Winner"
+      },
+      {
+        "ID": "Champion_Gamer",
+        "Category": "Community_Spotlight",
+        "Text": "Champion Gamer"
+      },
+      {
+        "ID": "Champion_Gamer_Creator",
+        "Category": "Community_Spotlight_Creator",
+        "Text": "Champion Gamer"
       }
     ],
     "ClubTitles": [
