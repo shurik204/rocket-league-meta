@@ -23194,6 +23194,46 @@
         "UTCStartTime": "2026-11-22 15:30:00",
         "UTCEndTime": "2026-11-22 21:00:00",
         "URL": "https://rl.gg/RLCS"
+      },
+      {
+        "Image": "https://rl-cdn.psyonix.com/EsportsIcons/ESPORTS_BUTTON_CCKO.png",
+        "Title": "Club Kick-Off",
+        "Description": "Club Kick-Off - Broadcast Day 1",
+        "UTCStartTime": "2026-12-09 14:30:00",
+        "UTCEndTime": "2026-12-09 23:00:00",
+        "URL": "https://rl.gg/RLCS"
+      },
+      {
+        "Image": "https://rl-cdn.psyonix.com/EsportsIcons/ESPORTS_BUTTON_CCKO.png",
+        "Title": "Club Kick-Off",
+        "Description": "Club Kick-Off - Broadcast Day 2",
+        "UTCStartTime": "2026-12-10 14:30:00",
+        "UTCEndTime": "2026-12-10 23:00:00",
+        "URL": "https://rl.gg/RLCS"
+      },
+      {
+        "Image": "https://rl-cdn.psyonix.com/EsportsIcons/ESPORTS_BUTTON_CCKO.png",
+        "Title": "Club Kick-Off",
+        "Description": "Club Kick-Off - Broadcast Day 3",
+        "UTCStartTime": "2026-12-11 14:30:00",
+        "UTCEndTime": "2026-12-11 21:00:00",
+        "URL": "https://rl.gg/RLCS"
+      },
+      {
+        "Image": "https://rl-cdn.psyonix.com/EsportsIcons/ESPORTS_BUTTON_CCKO.png",
+        "Title": "Club Kick-Off",
+        "Description": "Club Kick-Off - Broadcast Day 4",
+        "UTCStartTime": "2026-12-12 14:30:00",
+        "UTCEndTime": "2026-12-12 23:00:00",
+        "URL": "https://rl.gg/RLCS"
+      },
+      {
+        "Image": "https://rl-cdn.psyonix.com/EsportsIcons/ESPORTS_BUTTON_CCKO.png",
+        "Title": "Club Kick-Off",
+        "Description": "Club Kick-Off - Broadcast Day 5",
+        "UTCStartTime": "2026-12-13 14:30:00",
+        "UTCEndTime": "2026-12-13 22:30:00",
+        "URL": "https://rl.gg/RLCS"
       }
     ]
   },
