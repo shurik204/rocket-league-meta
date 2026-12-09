@@ -6847,6 +6847,14 @@
       {
         "Name": "GracieVanBrunt_HOURGLASS",
         "ExternalUrl": "https://open.spotify.com/track/0wejZszJesttJYEkgkpFWb"
+      },
+      {
+        "Name": "KRITIKAL_WATCHDIS_RLedit",
+        "ExternalUrl": "https://open.spotify.com/track/4jnreaIZunqfQXtAb0JPDv"
+      },
+      {
+        "Name": "KRITIKAL_WATCHDIS",
+        "ExternalUrl": "https://open.spotify.com/track/4jnreaIZunqfQXtAb0JPDv"
       }
     ]
   },
@@ -7616,6 +7624,8 @@
       "MX_OST_Season24.GracieVanBrunt_HOURGLASS_RLedit",
       "MX_OST_Season24.kid_akio_cagescriptera",
       "MX_OST_Season24.kid_akio_cagescriptera_RLedit",
+      "MX_OST_Season24.KRITIKAL_WATCHDIS",
+      "MX_OST_Season24.KRITIKAL_WATCHDIS_RLedit",
       "MX_OST_Season24.Noseph_WithoutYou",
       "MX_OST_Season24.Noseph_WithoutYou_RLedit",
       "MX_OST_Season24.PrimateAndNersha_Gravity",
@@ -7825,11 +7835,11 @@
     "Theme": {
       "TitleTracks": [
         {
-          "Track": "AkSoundCue'MX_OST_Season24.GracieVanBrunt_HOURGLASS_RLedit'",
-          "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.GracieVanBrunt_HOURGLASS'"
+          "Track": "AkSoundCue'MX_OST_Season24.KRITIKAL_WATCHDIS_RLedit'",
+          "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.KRITIKAL_WATCHDIS'"
         }
       ],
-      "NeverPlayInFirstTracklist": "AkSoundCue'MX_OST_Season24.GracieVanBrunt_HOURGLASS'",
+      "NeverPlayInFirstTracklist": "AkSoundCue'MX_OST_Season24.KRITIKAL_WATCHDIS'",
       "DefaultIcon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.Duumu_Blinded'",
       "KonamiCode": {
         "Track": "AkSoundCue'MX_MainMenu.MX_AdamBurgess_SARPBCTheme'",
@@ -7864,6 +7874,10 @@
             {
               "Track": "AkSoundCue'MX_OST_Season24.kid_akio_cagescriptera'",
               "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.kid_akio_cagescriptera'"
+            },
+            {
+              "Track": "AkSoundCue'MX_OST_Season24.KRITIKAL_WATCHDIS'",
+              "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.KRITIKAL_WATCHDIS'"
             },
             {
               "Track": "AkSoundCue'MX_OST_Season24.Noseph_WithoutYou'",
@@ -21531,6 +21545,14 @@
       {
         "KeyName": "PrimeUpdate60_1_EE806804DE532DA03B291E1B15EB548E",
         "Content": "v0yBTpON1AbXzet7FriY321XvTSaZPLOpvtYvp3fVyI="
+      },
+      {
+        "KeyName": "PrimeUpdate60_1_A95161F4B789DA7668553D75A108040F",
+        "Content": "PbqON4G9rD09suTFRT8xflg17FCjSqEyMtM9pwh53H8="
+      },
+      {
+        "KeyName": "PrimeUpdate60_1_FBEA3A784B2B104419BD34370CD8C875",
+        "Content": "JyjHIC7pnTACtee6PLTejxzaZYNMC6+vlEpW0EaRi6A="
       }
     ]
   },
@@ -22274,6 +22296,30 @@
         "Section": "MusicArtist",
         "Key": "kid_akio_cagescriptera_RLedit",
         "Value": "k?d"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicTitle",
+        "Key": "KRITIKAL_WATCHDIS",
+        "Value": "WATCHDIS!"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicArtist",
+        "Key": "KRITIKAL_WATCHDIS",
+        "Value": "KRITIKAL"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicTitle",
+        "Key": "KRITIKAL_WATCHDIS_RLedit",
+        "Value": "WATCHDIS!"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicArtist",
+        "Key": "KRITIKAL_WATCHDIS_RLedit",
+        "Value": "KRITIKAL"
       },
       {
         "Package": "TAGame",
