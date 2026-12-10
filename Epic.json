@@ -21467,6 +21467,10 @@
         "Content": "gkyydQ8KJh4egcGByv9/4DYmqpmqtFbPEx+avwMiBZw="
       },
       {
+        "KeyName": "PrimeUpdate60_1_BBA91D89B0B561C8EBBAE35EAE776EBF",
+        "Content": "pF3EbUN7DRcmtn1iMOj6xe4WCCRcCNKAbW1frbDIjwQ="
+      },
+      {
         "KeyName": "PrimeUpdate60_1_F43924E89173464E346D031F4507D036",
         "Content": "n88iKmHxiHY9XoPJq50ujFozk+KELEvQgMGDmz71Y5Q="
       },
@@ -22248,6 +22252,12 @@
         "Section": "wheel_bluesteel_SE_Inverted_PA",
         "Key": "Label",
         "Value": "Dimonix: Inverted"
+      },
+      {
+        "Package": "Products",
+        "Section": "boost_s25frostyfest01rg",
+        "Key": "Label",
+        "Value": "Yuletide Frost"
       },
       {
         "Package": "TAGame",
