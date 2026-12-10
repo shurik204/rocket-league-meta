@@ -17315,6 +17315,36 @@
         "ID": "Champion_Gamer_Creator",
         "Category": "Community_Spotlight_Creator",
         "Text": "Champion Gamer"
+      },
+      {
+        "ID": "RLCS_Club_2026_KickOff_Contender",
+        "Category": "RLCS_Champion",
+        "Text": "RLCS Club Kick-Off Contender '26"
+      },
+      {
+        "ID": "RLCS_Club_2026_KickOff_Champion",
+        "Category": "RLCS_Champion",
+        "Text": "RLCS Club Kick-Off Champion '26"
+      },
+      {
+        "ID": "RLCS_Club_2027_Championship_Contender",
+        "Category": "RLCS_Champion",
+        "Text": "RLCS Club Championship Contender '27"
+      },
+      {
+        "ID": "RLCS_Club_2027_Championship_Champion",
+        "Category": "RLCS_Champion",
+        "Text": "RLCS Club Championship Champion '27"
+      },
+      {
+        "ID": "RLCS_CLUB_KICKOFF_2026_ATTENDEE",
+        "Category": "Community_Spotlight",
+        "Text": "RLCS Club Kick-Off Attendee '26"
+      },
+      {
+        "ID": "RLCS_CLUB_CHAMPIONSHIP_2027_ATTENDEE",
+        "Category": "Community_Spotlight",
+        "Text": "RLCS Club Championship Attendee '27"
       }
     ],
     "ClubTitles": [
