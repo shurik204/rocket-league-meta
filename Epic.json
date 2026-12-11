@@ -23093,6 +23093,11 @@
     "Class": "RPCConfig_X",
     "MaxRPCsPerBatch": 1
   },
+  "BlogConfig": {
+    "Class": "BlogConfig_X",
+    "Entries": [],
+    "MotD": "RLCS Club Kick-Off | Day 3 | Team Heretics - NRG | Twisted Minds - Team Vision | Ninjas in Pyjamas - FUT Esports | Shopify Rebellion - Team Vitality | Check out BLAST.tv for the full bracket"
+  },
   "EsportConfig": {
     "Class": "ESportConfig_TA",
     "Events": [
