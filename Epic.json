@@ -3822,6 +3822,15 @@
         "EventFolderName": "Event.NovemberSeasonRush(Season24)",
         "Subtitle": "Boost Your Rocket Pass",
         "Description": "Season Rush offers a chance to climb the Rocket Pass Tiers at supersonic speed! Complete Season Rush Challenges and level up while you race your way to the Pro Tiers."
+      },
+      {
+        "StartTime": 1797008400,
+        "EndTime": 1797613200,
+        "BackgroundImageURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/HallofFame/HallofFame_LTE_EventScreen_K3EAl_vxe5-HPipUI5o4nA.jpg",
+        "BackgroundLogoURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/HallofFame/HallofFame_LTE_EventScreen_logo_bNcb0olS6AxELoAcAZ8BNw.png",
+        "EventFolderName": "Event.HallOfFame",
+        "Subtitle": "HALL OF FAME",
+        "Description": "Some players make plays. Others make history. Complete LTE Challenges to earn the 1 of 1, No Introduction Needed, and Himothy Player Titles, plus a Black Market Drop!"
       }
     ]
   },
@@ -17345,6 +17354,18 @@
         "ID": "RLCS_CLUB_CHAMPIONSHIP_2027_ATTENDEE",
         "Category": "Community_Spotlight",
         "Text": "RLCS Club Championship Attendee '27"
+      },
+      {
+        "ID": "1_of_1",
+        "Text": "1 OF 1"
+      },
+      {
+        "ID": "No_Introduction_Needed",
+        "Text": "NO INTRODUCTION NEEDED"
+      },
+      {
+        "ID": "Himothy",
+        "Text": "HIMOTHY"
       }
     ],
     "ClubTitles": [
