@@ -100,6 +100,10 @@
             "Frequency": 0.1
           },
           {
+            "Map": "MapList.Maps.eurostadium_snownight_p",
+            "Frequency": 0.1
+          },
+          {
             "Map": "MapList.Maps.farm_p",
             "Frequency": 0.5,
             "bInRotation": false
@@ -118,7 +122,7 @@
           },
           {
             "Map": "MapList.Maps.neotokyo_standard_p",
-            "Frequency": 1.6
+            "Frequency": 0.8
           },
           {
             "Map": "MapList.Maps.neotokyo_arcade_p",
@@ -150,6 +154,10 @@
             "Frequency": 0.2
           },
           {
+            "Map": "MapList.Maps.Park_Snowy_p",
+            "Frequency": 0.2
+          },
+          {
             "Map": "MapList.Maps.stadium_p",
             "Frequency": 1
           },
@@ -167,7 +175,7 @@
           },
           {
             "Map": "MapList.Maps.street_p",
-            "Frequency": 0.8
+            "Frequency": 0.5
           },
           {
             "Map": "MapList.Maps.trainstation_p",
@@ -207,6 +215,10 @@
           },
           {
             "Map": "MapList.Maps.utopiaStadium_lux_p",
+            "Frequency": 1
+          },
+          {
+            "Map": "MapList.Maps.utopiastadium_snow_p",
             "Frequency": 1
           },
           {
@@ -265,6 +277,10 @@
             "Frequency": 0.1
           },
           {
+            "Map": "MapList.Maps.eurostadium_snownight_p",
+            "Frequency": 0.1
+          },
+          {
             "Map": "MapList.Maps.farm_p",
             "Frequency": 0.5,
             "bInRotation": false
@@ -283,7 +299,7 @@
           },
           {
             "Map": "MapList.Maps.neotokyo_standard_p",
-            "Frequency": 1.6
+            "Frequency": 0.8
           },
           {
             "Map": "MapList.Maps.neotokyo_arcade_p",
@@ -315,6 +331,10 @@
             "Frequency": 0.2
           },
           {
+            "Map": "MapList.Maps.Park_Snowy_p",
+            "Frequency": 0.2
+          },
+          {
             "Map": "MapList.Maps.stadium_p",
             "Frequency": 1
           },
@@ -332,7 +352,7 @@
           },
           {
             "Map": "MapList.Maps.street_p",
-            "Frequency": 0.8
+            "Frequency": 0.5
           },
           {
             "Map": "MapList.Maps.trainstation_p",
@@ -372,6 +392,10 @@
           },
           {
             "Map": "MapList.Maps.utopiaStadium_lux_p",
+            "Frequency": 1
+          },
+          {
+            "Map": "MapList.Maps.utopiastadium_snow_p",
             "Frequency": 1
           },
           {
@@ -469,6 +493,10 @@
             "Frequency": 0.1
           },
           {
+            "Map": "MapList.Maps.eurostadium_snownight_p",
+            "Frequency": 0.1
+          },
+          {
             "Map": "MapList.Maps.farm_p",
             "Frequency": 0.5,
             "bInRotation": false
@@ -487,7 +515,7 @@
           },
           {
             "Map": "MapList.Maps.neotokyo_standard_p",
-            "Frequency": 1.6
+            "Frequency": 0.8
           },
           {
             "Map": "MapList.Maps.neotokyo_arcade_p",
@@ -519,6 +547,10 @@
             "Frequency": 0.2
           },
           {
+            "Map": "MapList.Maps.Park_Snowy_p",
+            "Frequency": 0.2
+          },
+          {
             "Map": "MapList.Maps.stadium_p",
             "Frequency": 1
           },
@@ -536,7 +568,7 @@
           },
           {
             "Map": "MapList.Maps.street_p",
-            "Frequency": 0.8
+            "Frequency": 0.5
           },
           {
             "Map": "MapList.Maps.trainstation_p",
@@ -576,6 +608,10 @@
           },
           {
             "Map": "MapList.Maps.utopiaStadium_lux_p",
+            "Frequency": 1
+          },
+          {
+            "Map": "MapList.Maps.utopiastadium_snow_p",
             "Frequency": 1
           },
           {
@@ -1264,7 +1300,8 @@
     "Title": "Dropshot",
     "Description": "Break the floor and score",
     "PlaylistNodeDefaultThumbnailPackage": "UI_PlayMenuV4_Arcade.playlist_dropshot_keyart",
-    "bAllowStayAsParty": "true"
+    "bAllowStayAsParty": "true",
+    "bForceDefaultTeamColors": "true"
   },
   "Rumble": {
     "Class": "PlaylistSettings_TA",
@@ -1419,6 +1456,7 @@
     "bAllowStayAsParty": "true",
     "bAllowEACWhitelist": "false",
     "bAllowEACTerminations": "true",
+    "bForceDefaultTeamColors": "true",
     "PopulationBuckets": [
       1,
       900,
@@ -1759,6 +1797,7 @@
     "PlaylistImageURL": "https://rl-cdn.psyonix.com/Playlists/Images/rl_event_mode_bg_DropshotRumble.jpg",
     "PlaylistNodeDefaultThumbnailPackage": "UI_PlayMenuV4_LTM.playlist_ltm_dropshotrumble",
     "bAllowStayAsParty": "true",
+    "bForceDefaultTeamColors": "true",
     "PopulationBuckets": [
       1,
       5000,
@@ -1790,6 +1829,7 @@
     "PlaylistImageURL": "https://rl-cdn.psyonix.com/Playlists/Images/rl_event_mode_bg_DropshotRumble.jpg",
     "PlaylistNodeDefaultThumbnailPackage": "UI_PlayMenuV4_LTM.playlist_ltm_dropshotrumble",
     "bAllowStayAsParty": "true",
+    "bForceDefaultTeamColors": "true",
     "PopulationBuckets": [
       1,
       5000,
@@ -3215,6 +3255,7 @@
     "PlaylistNodeDefaultThumbnailPackage": "UI_PlayMenuV4_LTM.playlist_ltm_SplitDrop_Rumble",
     "bAllowStayAsParty": "true",
     "bAllowBotFills": "false",
+    "bForceDefaultTeamColors": "true",
     "PopulationBuckets": [
       1,
       5000,
@@ -3264,7 +3305,7 @@
   "HonorDuelConfig": {
     "Class": "HonorDuelConfig_X",
     "StartTime": 1789542000,
-    "EndTime": 1797264000
+    "EndTime": 1805382000
   },
   "EpicConfig": {
     "Class": "EpicConfig_X",
@@ -3779,10 +3820,6 @@
       1
     ]
   },
-  "RankedConfig": {
-    "Class": "RankedConfig_X",
-    "SeasonEndTimeSeconds": 1797264000
-  },
   "SpecialEventsConfig": {
     "Class": "SpecialEventConfig_TA",
     "ActiveEvents": [
@@ -3795,33 +3832,6 @@
         "bIsTargetedChallengeEvent": true,
         "Subtitle": "Welcome Back, {0?PlayerName}",
         "Description": "Get back in action with Re-Fueled Challenges and earn rewards you may have missed while you were gone!"
-      },
-      {
-        "StartTime": 1790179200,
-        "EndTime": 1797264000,
-        "BackgroundImageURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/RunItUp/RL_U60_RunItUpLTE_EventScreen_asfkjh.jpg",
-        "BackgroundLogoURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/RunItUp/RL_U60_RunItUpLTE_EventScreen_Logo_asfjoh.png",
-        "EventFolderName": "Event.S24SeasonLongLTE",
-        "Subtitle": "RUN IT UP",
-        "Description": "Take on Challenges in the new Season-Long LTE to earn Nova Collection Drops and two stat-tracking Titles that update with your Season 24 Wins and MVPs!"
-      },
-      {
-        "StartTime": 1795712400,
-        "EndTime": 1797264000,
-        "BackgroundImageURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/TriHard/RL_U60_TriHardLTE_EventScreen_Bzmdud3nqrxIyScNM_zmuw.jpg",
-        "BackgroundLogoURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/TriHard/RL_U60_TriHardLTE_EventScreen_Logo_gEpbPXCfAegcH8fCBgASFw.png",
-        "EventFolderName": "Event.S243v3LTE",
-        "Subtitle": "TRI-HARD",
-        "Description": "Complete Challenges to unlock the Fennec Decal KawaiiStickers, the animated Universal Decal Fizz Forward, the Best Buds Goal Explosion, a new Topper and five Titles."
-      },
-      {
-        "StartTime": 1796144400,
-        "EndTime": 1797264000,
-        "BackgroundImageURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/rl_season-rush_event-screen.jpg",
-        "BackgroundLogoURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/rl_season-rush_event-screen_logo.png",
-        "EventFolderName": "Event.NovemberSeasonRush(Season24)",
-        "Subtitle": "Boost Your Rocket Pass",
-        "Description": "Season Rush offers a chance to climb the Rocket Pass Tiers at supersonic speed! Complete Season Rush Challenges and level up while you race your way to the Pro Tiers."
       },
       {
         "StartTime": 1797008400,
@@ -3870,20 +3880,6 @@
   "ItemShopNotificationsConfig": {
     "Class": "ItemShopNotificationsConfig_TA",
     "bItemShopNotificationsEnabled": "true"
-  },
-  "EngagementEventsConfig": {
-    "Class": "EngagementEventsConfig_TA",
-    "bEngagementEventIconsEnabled": "true",
-    "Events": [
-      {
-        "Description": "Double XP",
-        "EventTypes": [
-          "EngagementEventType_DoubleXP"
-        ],
-        "EpochStartTime": 1796144400,
-        "EpochEndTime": 1797264000
-      }
-    ]
   },
   "EulaConfig": {
     "Class": "EulaConfig_TA",
@@ -10024,8 +10020,7 @@
   },
   "DynamicLogosConfig": {
     "Class": "DynamicLogosConfig_TA",
-    "bUseDynamicLogos": true,
-    "LogoURL": "https://rl-cdn.psyonix.com/LogoImages/S24/RL_U60_S24_MainMenuLogo_aoih.png"
+    "bUseDynamicLogos": true
   },
   "TradeConfig": {
     "Class": "TradeConfig_TA",
@@ -17366,6 +17361,156 @@
       {
         "ID": "Himothy",
         "Text": "HIMOTHY"
+      },
+      {
+        "ID": "S24_3v3_TopRank_100",
+        "Category": "TopRank_Purple",
+        "Text": "S24 3V3 TOP 100",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_3v3_TopRank_50",
+        "Category": "TopRank_Purple",
+        "Text": "S24 3V3 TOP 50",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_3v3_TopRank_25",
+        "Category": "TopRank_Purple",
+        "Text": "S24 3V3 TOP 25",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_3v3_TopRank_10",
+        "Category": "TopRank_Purple",
+        "Text": "S24 3V3 TOP 10",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_3v3_TopRank_1",
+        "Category": "TopRank_YellowAndPurple",
+        "Text": "S24 3V3 GLOBAL #1",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_2v2_TopRank_100",
+        "Category": "TopRank_Purple",
+        "Text": "S24 2V2 TOP 100",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_2v2_TopRank_50",
+        "Category": "TopRank_Purple",
+        "Text": "S24 2V2 TOP 50",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_2v2_TopRank_25",
+        "Category": "TopRank_Purple",
+        "Text": "S24 2V2 TOP 25",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_2v2_TopRank_10",
+        "Category": "TopRank_Purple",
+        "Text": "S24 2V2 TOP 10",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_2v2_TopRank_1",
+        "Category": "TopRank_YellowAndPurple",
+        "Text": "S24 2V2 GLOBAL #1",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_1v1_TopRank_100",
+        "Category": "TopRank_Purple",
+        "Text": "S24 1V1 TOP 100",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_1v1_TopRank_50",
+        "Category": "TopRank_Purple",
+        "Text": "S24 1V1 TOP 50",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_1v1_TopRank_25",
+        "Category": "TopRank_Purple",
+        "Text": "S24 1V1 TOP 25",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_1v1_TopRank_10",
+        "Category": "TopRank_Purple",
+        "Text": "S24 1V1 TOP 10",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S24_1v1_TopRank_1",
+        "Category": "TopRank_YellowAndPurple",
+        "Text": "S24 1V1 GLOBAL #1",
+        "SortPriority": 10
+      },
+      {
+        "ID": "S38_SSL_Heetseeker",
+        "Category": "SZN_1_White",
+        "Text": "S24 SUPER SEEKING LEGEND"
+      },
+      {
+        "ID": "S38_SSL_Dropshot",
+        "Category": "SZN_1_White",
+        "Text": "S24 Tile Annihilator"
+      },
+      {
+        "ID": "S38_SSL_Hoops",
+        "Category": "SZN_1_White",
+        "Text": "S24 Legendary Baller"
+      },
+      {
+        "ID": "S38_SSL_Snowday",
+        "Category": "SZN_1_White",
+        "Text": "S24 Ice Titan"
+      },
+      {
+        "ID": "S38_SSL_Rumble",
+        "Category": "SZN_1_White",
+        "Text": "S24 RNGenius"
+      },
+      {
+        "ID": "S38_SuperSonic_Legend",
+        "Category": "SZN_1_White",
+        "Text": "S24 Supersonic Legend"
+      },
+      {
+        "ID": "S38_Grand_Champion_Heatseeker",
+        "Category": "SZN_1_Red",
+        "Text": "S24 HEATSEEKER ACE"
+      },
+      {
+        "ID": "S38_Grand_Champion_Dropshot",
+        "Category": "SZN_1_Red",
+        "Text": "S24 Floor Destroyer"
+      },
+      {
+        "ID": "S38_Grand_Champion_Hoops",
+        "Category": "SZN_1_Red",
+        "Text": "S24 Dunk Master"
+      },
+      {
+        "ID": "S38_Grand_Champion_Snowday",
+        "Category": "SZN_1_Red",
+        "Text": "S24 Blizzard Wizard"
+      },
+      {
+        "ID": "S38_Grand_Champion_Rumble",
+        "Category": "SZN_1_Red",
+        "Text": "S24 RNG Champ"
+      },
+      {
+        "ID": "S38_Grand_Champion",
+        "Category": "SZN_1_Red",
+        "Text": "S24 Grand Champion"
       }
     ],
     "ClubTitles": [
@@ -17616,12 +17761,6 @@
       11907
     ]
   },
-  "RocketPassConfig": {
-    "Class": "RocketPassConfig_TA",
-    "RocketPassID": 30,
-    "StartTime": 1790179200,
-    "EndTime": 1797264000
-  },
   "UIConfig": {
     "Class": "UIConfig_TA",
     "bCrateRouletteEnabled": "false",
@@ -17637,7 +17776,7 @@
     "MainMenuBG": "MMBG_Default",
     "bShowAnthems": true,
     "bDisplayVideoQualitySetting": "true",
-    "CurrentActiveSeason": 24,
+    "CurrentActiveSeason": 0,
     "SupportURL": "https://support.rocketleague.com/hc/en-us/categories/1260801589709-Rocket-League"
   },
   "TextModerationConfig": {
@@ -17930,9 +18069,7 @@
   "ChallengeConfig": {
     "Class": "ChallengeConfig_TA",
     "MaxSecondsDelayNewNotification": 0,
-    "TrainingFolderName": "Training",
-    "WeeklyFolderName": "Season24.Weekly",
-    "SeasonFolderName": "Season24.Season"
+    "TrainingFolderName": "Training"
   },
   "EOSVoiceConfig": {
     "Class": "EOSVoiceConfig_TA",
@@ -21608,6 +21745,14 @@
       {
         "KeyName": "PrimeUpdate60_1_FBEA3A784B2B104419BD34370CD8C875",
         "Content": "JyjHIC7pnTACtee6PLTejxzaZYNMC6+vlEpW0EaRi6A="
+      },
+      {
+        "KeyName": "PrimeUpdate61_C83850EFADA2451478D3B11C82043916",
+        "Content": "EKnZko+NXZPZHB8Q/3x3THJDKKJOFybrL/e96tRfg30="
+      },
+      {
+        "KeyName": "PrimeUpdate61_65ECCF62003CEA8E79D5E3F7F93016EF",
+        "Content": "q1HXSv9hiS9yoDjoVwQywdF+vWxSv/PFKfpVS7sties="
       }
     ]
   },
@@ -22501,6 +22646,216 @@
         "Section": "MusicArtist",
         "Key": "WestonAndTestonAndpolymath_WakeInTheSilence_RLedit",
         "Value": "Weston & Teston & polyma+h"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_TwilightEagleT1_Flames",
+        "Key": "Label",
+        "Value": "Flames"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_TwilightEagleT1_Lightning",
+        "Key": "Label",
+        "Value": "Lightning"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_TwilightEagleT1_Stripes",
+        "Key": "Label",
+        "Value": "Stripes"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_TwilightEagleT1_Wings",
+        "Key": "Label",
+        "Value": "Wings"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_TwilightEagleT2_Flames",
+        "Key": "Label",
+        "Value": "Flames"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_TwilightEagleT2_Lightning",
+        "Key": "Label",
+        "Value": "Lightning"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_TwilightEagleT2_Stripes",
+        "Key": "Label",
+        "Value": "Stripes"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_TwilightEagleT2_Wings",
+        "Key": "Label",
+        "Value": "Wings"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_twilighteagleT1_Livery01",
+        "Key": "Label",
+        "Value": "Speckled Crimson"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_TwilightEagleT1_Livery02",
+        "Key": "Label",
+        "Value": "Pitch Legend"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_TwilightEagleT1_Livery03",
+        "Key": "Label",
+        "Value": "LB Super Silhouette"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_TwilightEagleT1_Livery04",
+        "Key": "Label",
+        "Value": "Cloud White"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_TwilightEagleT1_Livery05",
+        "Key": "Label",
+        "Value": "Sparkling Silver"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_TwilightEagleT1_Livery06",
+        "Key": "Label",
+        "Value": "Super Clear Red"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_twilighteagleT2_Livery01",
+        "Key": "Label",
+        "Value": "Speckled Crimson"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_TwilightEagleT2_Livery02",
+        "Key": "Label",
+        "Value": "Pitch Legend"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_TwilightEagleT2_Livery03",
+        "Key": "Label",
+        "Value": "LB Super Silhouette"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_TwilightEagleT2_Livery04",
+        "Key": "Label",
+        "Value": "Cloud White"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_TwilightEagleT2_Livery05",
+        "Key": "Label",
+        "Value": "Sparkling Silver"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_TwilightEagleT2_Livery06",
+        "Key": "Label",
+        "Value": "Super Clear Red"
+      },
+      {
+        "Package": "Products",
+        "Section": "body_TwilightEagleT1",
+        "Key": "Label",
+        "Value": "2027 Nissan Skyline"
+      },
+      {
+        "Package": "Products",
+        "Section": "body_TwilightEagleT2",
+        "Key": "Label",
+        "Value": "2027 Nissan Skyline RLE"
+      },
+      {
+        "Package": "Products",
+        "Section": "engineaudio_twilighteagle",
+        "Key": "Label",
+        "Value": "2027 Nissan Skyline"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_twilighteagle",
+        "Key": "Label",
+        "Value": "2027 Nissan Skyline"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_sport75",
+        "Key": "Label",
+        "Value": "Michelin - SP101"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_presentbow_psp",
+        "Key": "Label",
+        "Value": "Gift Bow G+W"
+      },
+      {
+        "Package": "Products",
+        "Section": "boost_turbotechnopsp",
+        "Key": "Label",
+        "Value": "Spriteful G+W"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_energyribbonpsp",
+        "Key": "Label",
+        "Value": "ReHacktive G+W"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_totakapsp",
+        "Key": "Label",
+        "Value": "Nipper G+W"
+      },
+      {
+        "Package": "Products",
+        "Section": "crateunlocked_luxmed2",
+        "Key": "Label",
+        "Value": "Legendary Collection I"
+      },
+      {
+        "Package": "Products",
+        "Section": "crateunlocked_luxhigh1",
+        "Key": "Label",
+        "Value": "Legendary Collection II"
+      },
+      {
+        "Package": "Products",
+        "Section": "crateunlocked_luxhigh2",
+        "Key": "Label",
+        "Value": "Legendary Collection III"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "ProductSeries",
+        "Key": "Series10915",
+        "Value": "Legendary Collection I"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "ProductSeries",
+        "Key": "Series10916",
+        "Value": "Legendary Collection II"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "ProductSeries",
+        "Key": "Series10917",
+        "Value": "Legendary Collection III"
       },
       {
         "Package": "Products",
