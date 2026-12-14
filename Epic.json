@@ -22823,6 +22823,60 @@
       },
       {
         "Package": "Products",
+        "Section": "hat_s25rankreward01",
+        "Key": "Label",
+        "Value": "S24 Bronze"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_s25rankreward02",
+        "Key": "Label",
+        "Value": "S24 Silver"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_s25rankreward03",
+        "Key": "Label",
+        "Value": "S24 Gold"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_s25rankreward04",
+        "Key": "Label",
+        "Value": "S24 Platinum"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_s25rankreward05",
+        "Key": "Label",
+        "Value": "S24 Diamond"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_s25rankreward06",
+        "Key": "Label",
+        "Value": "S24 Champion"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_s25rankreward07",
+        "Key": "Label",
+        "Value": "S24 Grand Champion"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_s25rankreward08",
+        "Key": "Label",
+        "Value": "S24 Supersonic Legend"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_s25rankreward09",
+        "Key": "Label",
+        "Value": "S24 Top 100"
+      },
+      {
+        "Package": "Products",
         "Section": "crateunlocked_luxmed2",
         "Key": "Label",
         "Value": "Legendary Collection I"
