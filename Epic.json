@@ -23114,11 +23114,6 @@
     "Class": "RPCConfig_X",
     "MaxRPCsPerBatch": 1
   },
-  "BlogConfig": {
-    "Class": "BlogConfig_X",
-    "Entries": [],
-    "MotD": "RLCS Club Kick-Off | Day 5 | FURIA 0 - 4 Team Vitality | Team Falcons 2 - 4 Twisted Minds | Team Vitality 3 - 4 Twisted Minds | Gen.G Mobil1 Racing 1 - 4 Twisted Minds | Gentle Mates 4 - 1 Twisted Minds | Check out BLAST.tv for the full bracket"
-  },
   "EsportConfig": {
     "Class": "ESportConfig_TA",
     "Events": [
