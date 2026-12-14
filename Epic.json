@@ -1093,6 +1093,23 @@
             "Frequency": 1
           }
         ]
+      },
+      {
+        "SetName": "KnucklePuck",
+        "Maps": [
+          {
+            "Map": "MapList.Maps.stadium_winter_p",
+            "Frequency": 1
+          },
+          {
+            "Map": "MapList.Maps.eurostadium_snownight_p",
+            "Frequency": 1
+          },
+          {
+            "Map": "MapList.Maps.utopiastadium_snow_p",
+            "Frequency": 1
+          }
+        ]
       }
     ]
   },
@@ -3262,6 +3279,45 @@
       10000
     ]
   },
+  "KnucklePuck": {
+    "Class": "PlaylistSettings_TA",
+    "PlaylistID": 94,
+    "PlayerCount": 6,
+    "bApplyQuitPenalty": "true",
+    "bAllowClubs": "true",
+    "bIsMicroEventPlaylist": "true",
+    "MapSetName": "KnucklePuck",
+    "ServerCommand": "Game=TAGame.GameInfo_Hockey_TA?playtest?listen?Public",
+    "PresetMutators": [
+      {
+        "bHideSettings": true,
+        "PresetTags": [
+          {
+            "Category": "Items",
+            "Setting": "ItemsModeKnucklePuck"
+          },
+          {
+            "Category": "BallMaxSpeed",
+            "Setting": "FastBall"
+          },
+          {
+            "Category": "BallBounciness",
+            "Setting": "LowBounciness"
+          }
+        ]
+      }
+    ],
+    "Title": "Tactical Snow Day",
+    "Description": "Choose from three power-ups to slap around the puck and thwart your opponents in this fast paced twist on Snow Day!",
+    "PlaylistNodeDefaultThumbnailPackage": "UI_PlayMenuV4_LTM.playlist_ltm_knucklepuck",
+    "bAllowStayAsParty": "true",
+    "bAllowBotFills": "true",
+    "PopulationBuckets": [
+      1,
+      5000,
+      10000
+    ]
+  },
   "CrossplayConfig": {
     "Class": "CrossplayConfig_X",
     "Groups": [
@@ -3841,6 +3897,24 @@
         "EventFolderName": "Event.HallOfFame",
         "Subtitle": "HALL OF FAME",
         "Description": "Some players make plays. Others make history. Complete LTE Challenges to earn the 1 of 1, No Introduction Needed, and Himothy Player Titles, plus a Black Market Drop!"
+      },
+      {
+        "StartTime": 1797267600,
+        "EndTime": 1799164800,
+        "BackgroundImageURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/FrostyFest/2026/FrostyFest_LTE_EventScreen_a-HGAFE1TaknmvOCM_sNHA.jpg",
+        "BackgroundLogoURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/FrostyFest/2026/FrostyFest_LTE_EventScreen_logo_PPsMRP9nBy-SLp9y2QQl6w.png",
+        "EventFolderName": "Event.FrostyFest2026",
+        "Subtitle": "FROSTY FEST",
+        "Description": "It's the coziest time of the year, and Frosty Fest is back! Unwrap frosty rewards, including icy new items and returning favorites, and jump into the new Tactical Snow Day LTM with friends!"
+      },
+      {
+        "StartTime": 1797267600,
+        "EndTime": 1805382000,
+        "BackgroundImageURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/Legends/Phase1/Legends_LTE_EventScreen_u6hO2ZNgSErn9nN748yl4A.jpg",
+        "BackgroundLogoURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/Legends/Phase1/Legends_LTE_EventScreen_logo_8GYbtAe1d-DeIYc25ijN1A.png",
+        "EventFolderName": "Event.S25Legends1",
+        "Subtitle": "LEGENDS",
+        "Description": "The first part of the Legends LTE is here! Complete Challenges to earn new Legendary Collection Drops and get ready for two more stages of Challenges and rewards throughout Season 25!"
       }
     ]
   },
@@ -6860,6 +6934,14 @@
       {
         "Name": "KRITIKAL_WATCHDIS",
         "ExternalUrl": "https://open.spotify.com/track/4jnreaIZunqfQXtAb0JPDv"
+      },
+      {
+        "Name": "CaseyGibson_NaughtyList_RLedit",
+        "ExternalUrl": "https://open.spotify.com/track/7miLRnUXqThV17HXRqfzxP"
+      },
+      {
+        "Name": "CaseyGibson_NaughtyList",
+        "ExternalUrl": "https://open.spotify.com/track/7miLRnUXqThV17HXRqfzxP"
       }
     ]
   },
@@ -7840,17 +7922,28 @@
     "Theme": {
       "TitleTracks": [
         {
-          "Track": "AkSoundCue'MX_OST_Season24.KRITIKAL_WATCHDIS_RLedit'",
-          "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.KRITIKAL_WATCHDIS'"
+          "Track": "AkSoundCue'MX_OST_Season25.CaseyGibson_NaughtyList_RLedit'",
+          "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.CaseyGibson_NaughtyList'"
         }
       ],
-      "NeverPlayInFirstTracklist": "AkSoundCue'MX_OST_Season24.KRITIKAL_WATCHDIS'",
+      "NeverPlayInFirstTracklist": "AkSoundCue'MX_OST_Season25.CaseyGibson_NaughtyList'",
       "DefaultIcon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.Duumu_Blinded'",
       "KonamiCode": {
         "Track": "AkSoundCue'MX_MainMenu.MX_AdamBurgess_SARPBCTheme'",
         "Icon": "Texture2D'UI_MusicPlaylistThumbs.RLSoundtrack_01'"
       },
       "Playlists": [
+        {
+          "Name": "Season25",
+          "bDefaultSelected": true,
+          "Icon": "Texture2D'UI_MusicPlaylistThumbs.RocketLeague_Season25'",
+          "Tracks": [
+            {
+              "Track": "AkSoundCue'MX_OST_Season25.CaseyGibson_NaughtyList'",
+              "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.CaseyGibson_NaughtyList'"
+            }
+          ]
+        },
         {
           "Name": "Season24",
           "bDefaultSelected": true,
@@ -10020,7 +10113,8 @@
   },
   "DynamicLogosConfig": {
     "Class": "DynamicLogosConfig_TA",
-    "bUseDynamicLogos": true
+    "bUseDynamicLogos": true,
+    "LogoURL": "https://rl-cdn.psyonix.com/LogoImages/S25/S25_MainMenuLogo_fWdh0Bjv6yYEeutvtLmZ0w.png"
   },
   "TradeConfig": {
     "Class": "TradeConfig_TA",
@@ -17321,6 +17415,11 @@
         "Text": "Champion Gamer"
       },
       {
+        "ID": "SE_FlipReset",
+        "Category": "AuraFarmer",
+        "Text": "I CAN FLIP RESET {FlipReset}"
+      },
+      {
         "ID": "RLCS_Club_2026_KickOff_Contender",
         "Category": "RLCS_Champion",
         "Text": "RLCS Club Kick-Off Contender '26"
@@ -17351,6 +17450,10 @@
         "Text": "RLCS Club Championship Attendee '27"
       },
       {
+        "ID": "CHILL_OUT",
+        "Text": "CHILL OUT"
+      },
+      {
         "ID": "1_of_1",
         "Text": "1 OF 1"
       },
@@ -17361,6 +17464,18 @@
       {
         "ID": "Himothy",
         "Text": "HIMOTHY"
+      },
+      {
+        "ID": "RP_S25_FreeTitle01",
+        "Text": "Mythical"
+      },
+      {
+        "ID": "RP_S25_PremiumTitle01",
+        "Text": "Ball Hawk"
+      },
+      {
+        "ID": "RP_S25_PremiumTitle02",
+        "Text": "Daredevil"
       },
       {
         "ID": "S24_3v3_TopRank_100",
@@ -17453,6 +17568,157 @@
         "SortPriority": 10
       },
       {
+        "ID": "I_Am_Rocket_League",
+        "Category": "AuraFarmer",
+        "Text": "I AM ROCKET LEAGUE {RLShieldLogo}"
+      },
+      {
+        "ID": "AutoTour_25_Bronze_1",
+        "Text": "S25 {Bronze} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_Bronze_2",
+        "Category": "AutoTour_Completed",
+        "Text": "S25 {Bronze} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_Silver_1",
+        "Text": "S25 {Silver} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_Silver_2",
+        "Category": "AutoTour_Completed",
+        "Text": "S25 {Silver} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_Gold_1",
+        "Text": "S25 {Gold} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_Gold_2",
+        "Category": "AutoTour_Completed",
+        "Text": "S25 {Gold} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_Platinum_1",
+        "Text": "S25 {Platinum} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_Platinum_2",
+        "Category": "AutoTour_Completed",
+        "Text": "S25 {Platinum} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_Diamond_1",
+        "Text": "S25 {Diamond} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_Diamond_2",
+        "Category": "AutoTour_Completed",
+        "Text": "S25 {Diamond} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_Champion_1",
+        "Text": "S25 {Champion} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_Champion_2",
+        "Category": "AutoTour_Completed",
+        "Text": "S25 {Champion} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_GrandChampion_1",
+        "Text": "S25 {GrandChampion} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_GrandChampion_2",
+        "Category": "AutoTour_CompletedGC",
+        "Text": "S25 {GrandChampion} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_SuperSonicLegend_1",
+        "Category": "AutoTour_CompletedSuperSonicLegend_1",
+        "Text": "S25 {Legend} Tournament Winner"
+      },
+      {
+        "ID": "AutoTour_25_SuperSonicLegend_2",
+        "Category": "AutoTour_CompletedSuperSonicLegend_2",
+        "Text": "S25 {Legend} Tournament Winner"
+      },
+      {
+        "ID": "Pentathlon_25_Bronze_1",
+        "Text": "S25 {Bronze} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_Bronze_2",
+        "Category": "AutoTour_Completed",
+        "Text": "S25 {Bronze} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_Silver_1",
+        "Text": "S25 {Silver} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_Silver_2",
+        "Category": "AutoTour_Completed",
+        "Text": "S25 {Silver} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_Gold_1",
+        "Text": "S25 {Gold} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_Gold_2",
+        "Category": "AutoTour_Completed",
+        "Text": "S25 {Gold} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_Platinum_1",
+        "Text": "S25 {Platinum} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_Platinum_2",
+        "Category": "AutoTour_Completed",
+        "Text": "S25 {Platinum} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_Diamond_1",
+        "Text": "S25 {Diamond} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_Diamond_2",
+        "Category": "AutoTour_Completed",
+        "Text": "S25 {Diamond} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_Champion_1",
+        "Text": "S25 {Champion} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_Champion_2",
+        "Category": "AutoTour_Completed",
+        "Text": "S25 {Champion} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_GrandChampion_1",
+        "Text": "S25 {GrandChampion} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_GrandChampion_2",
+        "Category": "AutoTour_CompletedGC",
+        "Text": "S25 {GrandChampion} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_SuperSonicLegend_1",
+        "Category": "AutoTour_CompletedSuperSonicLegend_1",
+        "Text": "S25 {Legend} Pentathlon Winner"
+      },
+      {
+        "ID": "Pentathlon_25_SuperSonicLegend_2",
+        "Category": "AutoTour_CompletedSuperSonicLegend_2",
+        "Text": "S25 {Legend} Pentathlon Winner"
+      },
+      {
         "ID": "S38_SSL_Heetseeker",
         "Category": "SZN_1_White",
         "Text": "S24 SUPER SEEKING LEGEND"
@@ -17511,6 +17777,16 @@
         "ID": "S38_Grand_Champion",
         "Category": "SZN_1_Red",
         "Text": "S24 Grand Champion"
+      },
+      {
+        "ID": "Get_Up_And_Get_Loud",
+        "Category": "Community_Spotlight",
+        "Text": "GET UP AND GET LOUD"
+      },
+      {
+        "ID": "Get_Up_And_Get_Loud_Creator",
+        "Category": "Community_Spotlight_Creator",
+        "Text": "GET UP AND GET LOUD"
       }
     ],
     "ClubTitles": [
@@ -17749,6 +18025,30 @@
       {
         "ID": "Club_S24_No Introduction",
         "Text": "No Introduction"
+      },
+      {
+        "ID": "Club_S25_M1",
+        "Text": "S25 Prospect Club"
+      },
+      {
+        "ID": "Club_S25_M2",
+        "Text": "S25 Signature Club"
+      },
+      {
+        "ID": "Club_S25_M3",
+        "Text": "S25 Premier Club"
+      },
+      {
+        "ID": "Club_Squad_Goals",
+        "Text": "Squad Goals"
+      },
+      {
+        "ID": "Club_Legends_Only",
+        "Text": "Legends Only"
+      },
+      {
+        "ID": "Club_OG_Club",
+        "Text": "OG Club"
       }
     ]
   },
@@ -17759,7 +18059,215 @@
       12344,
       11906,
       11907
+    ],
+    "ShopCreditBundlePreviewColorOverrides": [
+      {
+        "ID": 20115,
+        "ColorOverrides": {
+          "BlueTeamPrimaryColor": {
+            "R": 0.4588,
+            "G": 0.2235,
+            "B": 0.898
+          },
+          "BlueTeamAccentColor": {
+            "R": 0.8745,
+            "G": 1,
+            "B": 0
+          },
+          "OrangeTeamPrimaryColor": {
+            "R": 0.9882,
+            "G": 0.0471,
+            "B": 0.5176
+          },
+          "OrangeTeamAccentColor": {
+            "R": 0.8745,
+            "G": 1,
+            "B": 0
+          }
+        }
+      },
+      {
+        "ID": 20116,
+        "ColorOverrides": {
+          "BlueTeamPrimaryColor": {
+            "R": 0.0471,
+            "G": 0.9882,
+            "B": 0.1255
+          },
+          "BlueTeamAccentColor": {
+            "R": 0.898,
+            "G": 0.898,
+            "B": 0.898
+          },
+          "OrangeTeamPrimaryColor": {
+            "R": 0.898,
+            "G": 0.2235,
+            "B": 0.2235
+          },
+          "OrangeTeamAccentColor": {
+            "R": 0,
+            "G": 1,
+            "B": 0
+          }
+        }
+      },
+      {
+        "ID": 20117,
+        "ColorOverrides": {
+          "BlueTeamPrimaryColor": {
+            "R": 0.0471,
+            "G": 0.9882,
+            "B": 0.1255
+          },
+          "BlueTeamAccentColor": {
+            "R": 1,
+            "G": 0,
+            "B": 0.6314
+          },
+          "OrangeTeamPrimaryColor": {
+            "R": 0.9882,
+            "G": 0.7843,
+            "B": 0.0471
+          },
+          "OrangeTeamAccentColor": {
+            "R": 1,
+            "G": 0.349,
+            "B": 0.7608
+          }
+        }
+      },
+      {
+        "ID": 20118,
+        "ColorOverrides": {
+          "BlueTeamPrimaryColor": {
+            "R": 0.2235,
+            "G": 0.3647,
+            "B": 0.498
+          },
+          "BlueTeamAccentColor": {
+            "R": 1,
+            "G": 0.7529,
+            "B": 0.349
+          },
+          "OrangeTeamPrimaryColor": {
+            "R": 0.698,
+            "G": 0.5176,
+            "B": 0.2431
+          },
+          "OrangeTeamAccentColor": {
+            "R": 0.898,
+            "G": 0.898,
+            "B": 0.898
+          }
+        }
+      },
+      {
+        "ID": 20111,
+        "ColorOverrides": {
+          "BlueTeamPrimaryColor": {
+            "R": 0.3647,
+            "G": 0.2431,
+            "B": 0.698
+          },
+          "BlueTeamAccentColor": {
+            "R": 1,
+            "G": 0,
+            "B": 0
+          },
+          "OrangeTeamPrimaryColor": {
+            "R": 0.9882,
+            "G": 0.0471,
+            "B": 0.0471
+          },
+          "OrangeTeamAccentColor": {
+            "R": 0,
+            "G": 0.698,
+            "B": 0
+          }
+        }
+      },
+      {
+        "ID": 20112,
+        "ColorOverrides": {
+          "BlueTeamPrimaryColor": {
+            "R": 0.1882,
+            "G": 0.0235,
+            "B": 0.498
+          },
+          "BlueTeamAccentColor": {
+            "R": 0.5922,
+            "G": 1,
+            "B": 0.349
+          },
+          "OrangeTeamPrimaryColor": {
+            "R": 0.9882,
+            "G": 0.9882,
+            "B": 0.0471
+          },
+          "OrangeTeamAccentColor": {
+            "R": 0.498,
+            "G": 0.9137,
+            "B": 1
+          }
+        }
+      },
+      {
+        "ID": 20113,
+        "ColorOverrides": {
+          "BlueTeamPrimaryColor": {
+            "R": 0.2431,
+            "G": 0.6824,
+            "B": 0.698
+          },
+          "BlueTeamAccentColor": {
+            "R": 0.898,
+            "G": 0.898,
+            "B": 0.898
+          },
+          "OrangeTeamPrimaryColor": {
+            "R": 0.9882,
+            "G": 0.0471,
+            "B": 0.0471
+          },
+          "OrangeTeamAccentColor": {
+            "R": 0.898,
+            "G": 0.898,
+            "B": 0.898
+          }
+        }
+      },
+      {
+        "ID": 20114,
+        "ColorOverrides": {
+          "BlueTeamPrimaryColor": {
+            "R": 0.3176,
+            "G": 0.2235,
+            "B": 0.498
+          },
+          "BlueTeamAccentColor": {
+            "R": 0.898,
+            "G": 0.898,
+            "B": 0.898
+          },
+          "OrangeTeamPrimaryColor": {
+            "R": 0.498,
+            "G": 0.2235,
+            "B": 0.3608
+          },
+          "OrangeTeamAccentColor": {
+            "R": 0.898,
+            "G": 0.898,
+            "B": 0.898
+          }
+        }
+      }
     ]
+  },
+  "RocketPassConfig": {
+    "Class": "RocketPassConfig_TA",
+    "RocketPassID": 31,
+    "StartTime": 1797267600,
+    "EndTime": 1805382000
   },
   "UIConfig": {
     "Class": "UIConfig_TA",
@@ -17773,10 +18281,10 @@
       20000
     ],
     "bUse1LVLIcon": "true",
-    "MainMenuBG": "MMBG_Default",
+    "MainMenuBG": "MMBG_UtopiaSnow",
     "bShowAnthems": true,
     "bDisplayVideoQualitySetting": "true",
-    "CurrentActiveSeason": 0,
+    "CurrentActiveSeason": 25,
     "SupportURL": "https://support.rocketleague.com/hc/en-us/categories/1260801589709-Rocket-League"
   },
   "TextModerationConfig": {
@@ -18069,7 +18577,9 @@
   "ChallengeConfig": {
     "Class": "ChallengeConfig_TA",
     "MaxSecondsDelayNewNotification": 0,
-    "TrainingFolderName": "Training"
+    "TrainingFolderName": "Training",
+    "WeeklyFolderName": "Season25.Weekly",
+    "SeasonFolderName": "Season25.Season"
   },
   "EOSVoiceConfig": {
     "Class": "EOSVoiceConfig_TA",
@@ -21753,6 +22263,14 @@
       {
         "KeyName": "PrimeUpdate61_65ECCF62003CEA8E79D5E3F7F93016EF",
         "Content": "q1HXSv9hiS9yoDjoVwQywdF+vWxSv/PFKfpVS7sties="
+      },
+      {
+        "KeyName": "PrimeUpdate61_5CD32FE6B814603A3153D474E1CF143D",
+        "Content": "GcL4+KjKgqqBIvB2ziSGqcsg1jHK840lfwweDqkQVNk="
+      },
+      {
+        "KeyName": "PrimeUpdate61_8B543A0583D85DDB54EDD000C763D97A",
+        "Content": "sYQfnLfcbkBhFoOr/qdoGjDOL8wqblJ46fVetvGlBdg="
       }
     ]
   },
@@ -22649,6 +23167,222 @@
       },
       {
         "Package": "Products",
+        "Section": "body_sudswobbly",
+        "Key": "Label",
+        "Value": "Colt VT"
+      },
+      {
+        "Package": "Products",
+        "Section": "boost_streetart",
+        "Key": "Label",
+        "Value": "Pop Dot"
+      },
+      {
+        "Package": "Products",
+        "Section": "ss_filmapocalypsea",
+        "Key": "Label",
+        "Value": "Smokin'"
+      },
+      {
+        "Package": "Products",
+        "Section": "ss_filmapocalypseb",
+        "Key": "Label",
+        "Value": "Plasma Plume"
+      },
+      {
+        "Package": "Products",
+        "Section": "ss_technodreamC",
+        "Key": "Label",
+        "Value": "Dreamlink"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_choice",
+        "Key": "Label",
+        "Value": "Funk Rock"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_ogledd",
+        "Key": "Label",
+        "Value": "Funkfire"
+      },
+      {
+        "Package": "Products",
+        "Section": "antenna_fingerhearts",
+        "Key": "Label",
+        "Value": "Heart Hand"
+      },
+      {
+        "Package": "Products",
+        "Section": "boost_stylized_lightning",
+        "Key": "Label",
+        "Value": "Ball Lightning"
+      },
+      {
+        "Package": "Products",
+        "Section": "boost_yolk",
+        "Key": "Label",
+        "Value": "Eggshaust"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_backfire_cobra",
+        "Key": "Label",
+        "Value": "Cobra"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_force_filmapocalypse",
+        "Key": "Label",
+        "Value": "Thermal Split"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_mustardwave",
+        "Key": "Label",
+        "Value": "Serrated Flow"
+      },
+      {
+        "Package": "Products",
+        "Section": "ss_lightsheen",
+        "Key": "Label",
+        "Value": "Sheenery"
+      },
+      {
+        "Package": "Products",
+        "Section": "explosion_sandskull",
+        "Key": "Label",
+        "Value": "Dust Devil"
+      },
+      {
+        "Package": "Products",
+        "Section": "explosion_technodream",
+        "Key": "Label",
+        "Value": "Fraylo"
+      },
+      {
+        "Package": "Products",
+        "Section": "Hat_ChibiOctane",
+        "Key": "Label",
+        "Value": "Mini Octane"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_eggskillet",
+        "Key": "Label",
+        "Value": "Fried Egg"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_madonion",
+        "Key": "Label",
+        "Value": "Angry Onion"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_rl200",
+        "Key": "Label",
+        "Value": "Earth Mover"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_rl246",
+        "Key": "Label",
+        "Value": "Alpha Structure"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_rl269",
+        "Key": "Label",
+        "Value": "Hex Lattice"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_s23wheel5",
+        "Key": "Label",
+        "Value": "Sonic Sub"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_s23wheel5se",
+        "Key": "Label",
+        "Value": "Sonic Sub: Remixed"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_sport72",
+        "Key": "Label",
+        "Value": "Stunner"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_sport72se",
+        "Key": "Label",
+        "Value": "Stunner: Inverted"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_sport74",
+        "Key": "Label",
+        "Value": "Matrix Glider"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_sport74se",
+        "Key": "Label",
+        "Value": "Matrix Glider: Inverted"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_sport77",
+        "Key": "Label",
+        "Value": "Pilot Vanguard"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_sport77se",
+        "Key": "Label",
+        "Value": "Pilot Vanguard: Inverted"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_sudswobbly_flames",
+        "Key": "Label",
+        "Value": "Flames"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_sudswobbly_lightning",
+        "Key": "Label",
+        "Value": "Lightning"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_sudswobbly_Livery01",
+        "Key": "Label",
+        "Value": "Cherry Bomb"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_sudswobbly_Livery02",
+        "Key": "Label",
+        "Value": "Tribe Vibe"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_sudswobbly_stripes",
+        "Key": "Label",
+        "Value": "Stripes"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_sudswobbly_wings",
+        "Key": "Label",
+        "Value": "Wings"
+      },
+      {
+        "Package": "Products",
         "Section": "Skin_TwilightEagleT1_Flames",
         "Key": "Label",
         "Value": "Flames"
@@ -22694,6 +23428,24 @@
         "Section": "Skin_TwilightEagleT2_Wings",
         "Key": "Label",
         "Value": "Wings"
+      },
+      {
+        "Package": "Products",
+        "Section": "Album_Anthem_Season25",
+        "Key": "Label",
+        "Value": "Season 25"
+      },
+      {
+        "Package": "Products",
+        "Section": "Album_Anthem_Season25",
+        "Key": "Artist",
+        "Value": "Various Artists"
+      },
+      {
+        "Package": "Products",
+        "Section": "engineaudio_sudswobbly",
+        "Key": "Label",
+        "Value": "Colt VT"
       },
       {
         "Package": "Products",
@@ -22769,6 +23521,30 @@
       },
       {
         "Package": "Products",
+        "Section": "skin_vanquish_onifire",
+        "Key": "Label",
+        "Value": "Oni Fire"
+      },
+      {
+        "Package": "Products",
+        "Section": "antenna_curlystraw",
+        "Key": "Label",
+        "Value": "Curly Straw"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_crystaluni",
+        "Key": "Label",
+        "Value": "Precious Unicorn"
+      },
+      {
+        "Package": "Products",
+        "Section": "AvatarBorder_S25RocketPass",
+        "Key": "Label",
+        "Value": "Rocket League Lifestyle"
+      },
+      {
+        "Package": "Products",
         "Section": "body_TwilightEagleT1",
         "Key": "Label",
         "Value": "2027 Nissan Skyline"
@@ -22793,9 +23569,393 @@
       },
       {
         "Package": "Products",
+        "Section": "Anthem_DionTimmer_BeUrs",
+        "Key": "Label",
+        "Value": "Be Urs"
+      },
+      {
+        "Package": "Products",
+        "Section": "Anthem_DionTimmer_BeUrs",
+        "Key": "Artist",
+        "Value": "Dion Timmer"
+      },
+      {
+        "Package": "Products",
+        "Section": "Anthem_ALLEYCVTLEVELUP_Believe",
+        "Key": "Label",
+        "Value": "Believe"
+      },
+      {
+        "Package": "Products",
+        "Section": "Anthem_ALLEYCVTLEVELUP_Believe",
+        "Key": "Artist",
+        "Value": "ALLEYCVT & LEVEL UP"
+      },
+      {
+        "Package": "Products",
+        "Section": "Anthem_NitroFun_WorldWideWeb",
+        "Key": "Label",
+        "Value": "World Wide Web"
+      },
+      {
+        "Package": "Products",
+        "Section": "Anthem_NitroFun_WorldWideWeb",
+        "Key": "Artist",
+        "Value": "Nitro Fun"
+      },
+      {
+        "Package": "Products",
+        "Section": "boost_s25frostyfest01",
+        "Key": "Label",
+        "Value": "Boreal Frost"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unifrosty02",
+        "Key": "Label",
+        "Value": "Polar Tint"
+      },
+      {
+        "Package": "Products",
+        "Section": "explosion_wildancient",
+        "Key": "Label",
+        "Value": "Winter Herald"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_igloopenguin",
+        "Key": "Label",
+        "Value": "Chilly Penguin"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_s25frostyfest",
+        "Key": "Label",
+        "Value": "Ice Art"
+      },
+      {
+        "Package": "Products",
+        "Section": "crateunlocked_winter26A",
+        "Key": "Label",
+        "Value": "Frosty Favorites"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_UniFrosty01",
+        "Key": "Label",
+        "Value": "Boxing Day"
+      },
+      {
+        "Package": "Products",
+        "Section": "Hat_BennyIzzy",
+        "Key": "Label",
+        "Value": "Benny + Izzy"
+      },
+      {
+        "Package": "Products",
+        "Section": "Anthem_CaseyGibson_NaughtyList",
+        "Key": "Label",
+        "Value": "Naughty List"
+      },
+      {
+        "Package": "Products",
+        "Section": "Anthem_CaseyGibson_NaughtyList",
+        "Key": "Artist",
+        "Value": "Casey Gibson"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_UniS25Falcons",
+        "Key": "Label",
+        "Value": "Falcons (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unis25faze",
+        "Key": "Label",
+        "Value": "FaZe Clan (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unis25furia",
+        "Key": "Label",
+        "Value": "Furia (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unis25fut",
+        "Key": "Label",
+        "Value": "FUT Esports (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unis25geng",
+        "Key": "Label",
+        "Value": "Gen. G (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_UniS25Gentlemates",
+        "Key": "Label",
+        "Value": "Gentle Mates (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unis25karminecorp",
+        "Key": "Label",
+        "Value": "Karmine Corp (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unis25kcpioneers",
+        "Key": "Label",
+        "Value": "KC Pioneers (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unis25nip",
+        "Key": "Label",
+        "Value": "Ninjas in Pyjamas (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unis25nrg",
+        "Key": "Label",
+        "Value": "NRG (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unis25shopifyrebellion",
+        "Key": "Label",
+        "Value": "Shopify Rebellion (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unis25ssg",
+        "Key": "Label",
+        "Value": "Spacestation Gaming (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unis25vitality",
+        "Key": "Label",
+        "Value": "Team Vitality (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unis25wildcard",
+        "Key": "Label",
+        "Value": "Wildcard (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unis25wolves",
+        "Key": "Label",
+        "Value": "Wolves Esports (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_UniS25ManCity",
+        "Key": "Label",
+        "Value": "Manchester City (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_UniS25TwistedMinds",
+        "Key": "Label",
+        "Value": "Twisted Minds (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RL_CS25_Falcons",
+        "Key": "Label",
+        "Value": "Falcons (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RL_CS25_Twisted_Minds",
+        "Key": "Label",
+        "Value": "Twisted Minds (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "Esportsteam_Wolves",
+        "Key": "Label",
+        "Value": "Esports Club Champ"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RL_CS25_FaZe",
+        "Key": "Label",
+        "Value": "FaZe Clan (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RL_CS25_Furia",
+        "Key": "Label",
+        "Value": "Furia (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RL_CS25_KC_Pioneers",
+        "Key": "Label",
+        "Value": "KC Pioneers (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RL_CS25_ManCity",
+        "Key": "Label",
+        "Value": "Manchester City (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RL_CS25_Vitality",
+        "Key": "Label",
+        "Value": "Team Vitality (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RL_CS25_Wildcard",
+        "Key": "Label",
+        "Value": "Wildcard (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RL_CS25_Wolves",
+        "Key": "Label",
+        "Value": "Wolves Esports (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RLCS25_FUT",
+        "Key": "Label",
+        "Value": "FUT Esports (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RLCS25_GenG",
+        "Key": "Label",
+        "Value": "Gen. G (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RLCS25_GentleMates",
+        "Key": "Label",
+        "Value": "Gentle Mates (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RLCS25_KarmineCorp",
+        "Key": "Label",
+        "Value": "Karmine Corp (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RLCS25_NIP",
+        "Key": "Label",
+        "Value": "Ninjas in Pyjamas (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RLCS25_NRG",
+        "Key": "Label",
+        "Value": "NRG (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RLCS25_ShopifyRebellion",
+        "Key": "Label",
+        "Value": "Shopify Rebellion (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_RLCS25_SSG",
+        "Key": "Label",
+        "Value": "Spacestation Gaming (Club Champ)"
+      },
+      {
+        "Package": "Products",
+        "Section": "pack_rlcs2027",
+        "Key": "Label",
+        "Value": "RLCS Club Championship"
+      },
+      {
+        "Package": "Products",
+        "Section": "pack_esportsbanners27",
+        "Key": "Label",
+        "Value": "RLCS Club Championship"
+      },
+      {
+        "Package": "Products",
         "Section": "wheel_sport75",
         "Key": "Label",
         "Value": "Michelin - SP101"
+      },
+      {
+        "Package": "Products",
+        "Section": "boost_shantysaucy01",
+        "Key": "Label",
+        "Value": "Gamma Rip"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_octane_shantysaucy01",
+        "Key": "Label",
+        "Value": "Rough Stock"
+      },
+      {
+        "Package": "Products",
+        "Section": "explosion_shantysaucy01",
+        "Key": "Label",
+        "Value": "The GOAT"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_shantysaucy02",
+        "Key": "Label",
+        "Value": "Nike ACG"
+      },
+      {
+        "Package": "Products",
+        "Section": "Wheel_ShantySaucy01",
+        "Key": "Label",
+        "Value": "All Conditions Gear"
+      },
+      {
+        "Package": "Products",
+        "Section": "Hat_ShantySaucey01",
+        "Key": "Label",
+        "Value": "Nike ACG"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_ShantySaucy01",
+        "Key": "Label",
+        "Value": "Nike ACG"
+      },
+      {
+        "Package": "Products",
+        "Section": "PlayerBanner_ShantySaucy02",
+        "Key": "Label",
+        "Value": "Nike ACG Summit"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_grain_shantysaucy01",
+        "Key": "Label",
+        "Value": "Rough Stock"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unishantysaucy01",
+        "Key": "Label",
+        "Value": "Nike ACG"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unishantysaucy02",
+        "Key": "Label",
+        "Value": "Nike ACG Picklejus"
       },
       {
         "Package": "Products",
@@ -22894,6 +24054,24 @@
         "Value": "Legendary Collection III"
       },
       {
+        "Package": "Products",
+        "Section": "crateunlocked_AT25",
+        "Key": "Label",
+        "Value": "Accolade Anthology"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "ProductSeries",
+        "Key": "Series10783",
+        "Value": "Accolade Anthology"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "ProductSeries",
+        "Key": "Series10909",
+        "Value": "Frosty Favorites"
+      },
+      {
         "Package": "TAGame",
         "Section": "ProductSeries",
         "Key": "Series10915",
@@ -22910,6 +24088,30 @@
         "Section": "ProductSeries",
         "Key": "Series10917",
         "Value": "Legendary Collection III"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicTitle",
+        "Key": "CaseyGibson_NaughtyList",
+        "Value": "Naughty List"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicArtist",
+        "Key": "CaseyGibson_NaughtyList",
+        "Value": "Casey Gibson"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicTitle",
+        "Key": "CaseyGibson_NaughtyList_RLedit",
+        "Value": "Naughty List"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicArtist",
+        "Key": "CaseyGibson_NaughtyList_RLedit",
+        "Value": "Casey Gibson"
       },
       {
         "Package": "Products",
@@ -23750,6 +24952,15 @@
         "UTCStartTime": "2026-12-13 14:30:00",
         "UTCEndTime": "2026-12-13 22:30:00",
         "URL": "https://rl.gg/RLCS"
+      },
+      {
+        "Image": "https://rl-cdn.psyonix.com/EsportsIcons/RL_U60_HallOfFame_LTE_EventLogo_qewrq.png",
+        "ButtonTitle": "Hall of Fame",
+        "ButtonDescription": "Vote Now",
+        "UTCStartTime": "2026-12-14 17:00:00",
+        "UTCEndTime": "2026-12-18 16:30:00",
+        "URL": "http://rl.gg/hall-of-fame",
+        "bShowLiveNow": false
       }
     ]
   },
