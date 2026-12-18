@@ -47,7 +47,7 @@ e39ada921093e2775e8f6f44ecc2ce9020f3c2a2 *Binaries/Win64/concrt140.dll
 9fdd12de5e8ccf3f60b85ec96bdea80bd303604d *Binaries/Win64/d3dcompiler_47.dll
 b16485213c8733d76ba22bcaa6927a8795511728 *Binaries/Win64/dbghelp.dll
 0316ea714db3968edb22f8c5ec55561f372539b9 *Binaries/Win64/discord_game_sdk.dll
-291b2325c11af6030a0f88eb6f3af94b6f054c22 *Binaries/Win64/EasyAntiCheat/Certificates/base.bin
+f2b77b85b48d18921a77fa3d76bd21e9efd42bcd *Binaries/Win64/EasyAntiCheat/Certificates/base.bin
 28ec963fecff0657987bf02649246d95d52953fd *Binaries/Win64/EasyAntiCheat/Certificates/base.cer
 aeb6faa6941b892431ab623f22f9d16f08fbb102 *Binaries/Win64/EasyAntiCheat/Certificates/runtime.conf
 16bd7e2a9231a579fa863d76e490adb0ad6e2ddb *Binaries/Win64/EasyAntiCheat/EasyAntiCheat_EOS_Setup.exe
@@ -83,7 +83,7 @@ fcdc3957f57a3d3dc720641ca65c2a175b9a9e18 *Binaries/Win64/msvcp140.dll
 ceb9650d0f24b3a78444322b4b28e8d2f6d62fdd *Binaries/Win64/msvcp140_2.dll
 f556af12a4d8030bf495d3465586f26767efa908 *Binaries/Win64/msvcp140_atomic_wait.dll
 0a0c1300f791c5ac00dbd0e131c099eef6a9ca93 *Binaries/Win64/msvcp140_codecvt_ids.dll
-f4c34eafbc722f18b57801b090354a953b4f6b53 *Binaries/Win64/RocketLeague.exe
+7a2384b6869833f0abbb66b639fbeaf0a5401e80 *Binaries/Win64/RocketLeague.exe
 452e29d8d9e2c18a62989742b9c48c2a51a4c468 *Binaries/Win64/RocketLeague_EAC.exe
 aef1c0b9fdf7aaa115e3c0a285c8ca8603f3852d *Binaries/Win64/ucrtbase.dll
 cb96c35a6c955be138cbafaf22b286e6c7f30ad5 *Binaries/Win64/vccorlib140.dll
