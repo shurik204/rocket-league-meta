@@ -1,9 +1,9 @@
 {
-    "build_date": "Oct 31 2026 18:08:23",
-    "g_psyonix_build_id": "261031.63733.533021",
-    "build_secret": "eba094a6fd9abbdf913dcbadf18ab59682671cdcc7cebc4902b81113273f5fa3",
-    "build_id": -242096153,
-    "feature_set": "PrimeUpdate60_1",
+    "build_date": "Dec  8 2026 02:47:42",
+    "g_psyonix_build_id": "261208.8323.537086",
+    "build_secret": "8eac37d82abc2bc2a2a868bfe96d39adabbd69c3c60865eafddc6f90eaa596d2",
+    "build_id": -1609963156,
+    "feature_set": "PrimeUpdate61",
     "curl_version": "7.67.0",
-    "eos_sdk_version": "1.19.2.2-58776509"
+    "eos_sdk_version": "1.20.0.3-60063259@RocketLeague"
 }
