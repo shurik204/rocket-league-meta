@@ -1,0 +1,26 @@
+<p>The below notice only applies to players purchasing Credits or Esports Tokens in Japan.</p>
+<p>{!特定商取引に基づく表示!}</p>
+<p>■利用料金</p>
+<p>有料コンテンツのご利用手続きの際、都度画面に表示いたします。</p>
+<p>■お支払い方法</p>
+<p>ゲーム内の有料コンテンツを利用するには、Credits, Esports Tokens等のゲーム内通貨が必要です。</p>
+<p>Epic Games Storeでのお支払いになります。</p>
+<p>■提供時期 </p>
+<p>ご利用手続き確定後、すぐにご利用いただけます。</p> 
+<p>■返品について </p>
+<p>ご利用手続き確定後の返品・交換には応じられませんので、ご了承ください。</p> 
+<p>■利用料金以外に発生する必要料金</p>
+<p>通信時に発生する通信料。</p>
+<p>■対応機種 </p>
+<p>対象のサービスが動作するPCが必要です。動作環境は利用機器又はウェブサイトの画面にてご確認ください。</p> 
+<p>■問い合わせ先</p>
+<p>サポートセンターウェブサイトの下記リンクよりメールでお問い合わせください。</p>
+<p>(https://support.rocketleague.com/hc/ja/) </p>
+<p>■運営事業者名 </p> 
+<p>Epic Games, Inc.</p> 
+<p>■代表者氏名 </p>
+<p>Tim Sweeney</p> 
+<p>■所在地 </p>
+<p>620 Crossroads Blvd., Cary, NC 27518, USA</p> 
+<p>■電話番号 </p> 
+<p>上記問い合わせ先へのご請求により遅滞なく提供いたします。</p> 
