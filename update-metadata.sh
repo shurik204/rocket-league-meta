@@ -47,6 +47,13 @@ CURL_VERSION=$(cat rocketleague.txt | grep -E '^libcurl/([0-9]+\.){1,3}[0-9]+' |
 
 echo "build_date=$BUILD_DATE" >> rocket_league_info
 echo "g_psyonix_build_id=$G_PSYONIX_BUILD_ID" >> rocket_league_info
+
+BUILD_VERSION_DATE=${G_PSYONIX_BUILD_ID%%.*}
+if [[ "$BUILD_VERSION_DATE" =~ ^[0-9]{6}$ && "$BUILD_VERSION_DATE" > "260918" ]]; then
+    BUILD_SECRET=$(python3 extract_build_secret.py "$GAME_INSTALL_DIR/Binaries/Win64/RocketLeague.exe")
+    echo "build_secret=$BUILD_SECRET" >> rocket_league_info
+fi
+
 echo "build_id=$PSY_BUILD_ID" >> rocket_league_info
 echo "feature_set=$FEATURE_SET" >> rocket_league_info
 echo "curl_version=$CURL_VERSION" >> rocket_league_info
@@ -66,14 +73,15 @@ mkdir -p data
 
 ./convert_to_json.py rocket_league_info data/Sugar.json
 
+echo "Storing game manifest"
+mv "$LEGENDARY_CONFIG_PATH/manifests/"Sugar_Windows_*.manifest data/Sugar.manifest
+
 echo "Writing list of game files"
-legendary list-files Sugar > data/files.txt 2> /dev/null
+legendary list-files --manifest data/Sugar.manifest --hashlist > data/files.txt 2> /dev/null
 
 echo "Storing legal texts"
 rm -rf data/Legal
 mkdir -p data/Legal
 mv "$GAME_INSTALL_DIR/TAGame/Legal/PC/"* data/Legal/
-echo "Storing game manifest"
-mv "$LEGENDARY_CONFIG_PATH/manifests/"Sugar_Windows_*.manifest data/Sugar.manifest
 
 echo "build_id=$G_PSYONIX_BUILD_ID" >> $GITHUB_OUTPUT
