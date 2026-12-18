@@ -52,7 +52,7 @@ fd5d0f06f54c59bb68583615cb5623a4f650730f *Binaries/Win64/EOSSDK-Win64-Shipping.d
 b5a6f2d00b7903cf8f4d2ff26980e2ae612ade1e *Binaries/Win64/msvcp140_2.dll
 a42f044fa0d210d7e96078e2d6ffe0753afd387a *Binaries/Win64/msvcp140_atomic_wait.dll
 63adee20e54004187275ff6020e81eed3a3b17f7 *Binaries/Win64/msvcp140_codecvt_ids.dll
-237b0ed41eb814add62b22b9a3678e7f420236e9 *Binaries/Win64/RocketLeague.exe
+4dbf87a7d11ff74e24e29155213ad8e1a1eb4fc5 *Binaries/Win64/RocketLeague.exe
 e98127a010bc6555e50e2ce7eba6ead8d8e13bf3 *Binaries/Win64/ucrtbase.dll
 cc3719ff6bed1107091f47d6985eb4304c2d730b *Binaries/Win64/vccorlib140.dll
 4812da5eb86a93fb0adc5bb60a4980ee8b0ad33a *Binaries/Win64/vcruntime140.dll
@@ -15999,7 +15999,7 @@ f10b7eb200e85f2ee232bee91ba44465d5fb20f9 *TAGame/CookedPCConsole/Swoosh_OOB.upk
 d2df71385f2ebea49a3139aac6ad2c7207197983 *TAGame/CookedPCConsole/Swoosh_P.upk
 0c5cd665cb24dda4a44edc4db11f67e908f5c9ba *TAGame/CookedPCConsole/swoosh_p_MapImage_SF.upk
 5e5f7dee95ea19938304314dcc3ff59e2747199e *TAGame/CookedPCConsole/Swoosh_SFX.upk
-2b870ccf424cf92d026c59aef5ed15c720f89a98 *TAGame/CookedPCConsole/TAGame.upk
+9660004fd3ea5cf17aee6993aeabb3f6ec46361a *TAGame/CookedPCConsole/TAGame.upk
 5554fa147ed654634449726827414566fc224d75 *TAGame/CookedPCConsole/Textures.tfc
 3cdb394372c8d64446e0feff049c33b4d750a2bd *TAGame/CookedPCConsole/Textures2.tfc
 e37a71ba7b539107bd7d5f2e20378b68cc8eebdf *TAGame/CookedPCConsole/Textures3.tfc
