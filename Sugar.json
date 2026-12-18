@@ -1,9 +1,9 @@
 {
-    "build_date": "Oct  1 2026 01:20:52",
-    "g_psyonix_build_id": "261001.2867.529371",
-    "build_secret": "1c72102bca07fb3ba34ef640656901df0658107ffe17bb3a6e9cd1cc578392ea",
-    "build_id": -1846618557,
-    "feature_set": "PrimeUpdate60",
+    "build_date": "Oct 13 2026 18:09:07",
+    "g_psyonix_build_id": "261013.63066.530866",
+    "build_secret": "76656a5b51ec57a13549eef732c8a8367638aa3a7989bade1f7e4e5f93d57625",
+    "build_id": -1885667689,
+    "feature_set": "PrimeUpdate60_1",
     "curl_version": "7.67.0",
-    "eos_sdk_version": "1.18.0.0-45084530"
+    "eos_sdk_version": "1.19.2.2-58776509"
 }
