@@ -1,8 +1,8 @@
 {
-    "build_date": "Jun 10 2025 20:22:48",
-    "g_psyonix_build_id": "250610.60392.487806",
-    "build_id": -1571787015,
-    "feature_set": "PrimeUpdate55",
+    "build_date": "Jul 21 2025 19:30:07",
+    "g_psyonix_build_id": "250721.67443.490872",
+    "build_id": -789534442,
+    "feature_set": "PrimeUpdate55_1",
     "curl_version": "7.67.0",
-    "eos_sdk_version": "1.17.1-41062279"
+    "eos_sdk_version": "1.17.1.0-42836111"
 }
