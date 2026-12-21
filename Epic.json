@@ -3890,17 +3890,8 @@
         "Description": "Get back in action with Re-Fueled Challenges and earn rewards you may have missed while you were gone!"
       },
       {
-        "StartTime": 1797008400,
-        "EndTime": 1797613200,
-        "BackgroundImageURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/HallofFame/HallofFame_LTE_EventScreen_K3EAl_vxe5-HPipUI5o4nA.jpg",
-        "BackgroundLogoURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/HallofFame/HallofFame_LTE_EventScreen_logo_bNcb0olS6AxELoAcAZ8BNw.png",
-        "EventFolderName": "Event.HallOfFame",
-        "Subtitle": "HALL OF FAME",
-        "Description": "Some players make plays. Others make history. Complete LTE Challenges to earn the 1 of 1, No Introduction Needed, and Himothy Player Titles, plus a Black Market Drop!"
-      },
-      {
         "StartTime": 1797267600,
-        "EndTime": 1799164800,
+        "EndTime": 1799168400,
         "BackgroundImageURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/FrostyFest/2026/FrostyFest_LTE_EventScreen_a-HGAFE1TaknmvOCM_sNHA.jpg",
         "BackgroundLogoURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/FrostyFest/2026/FrostyFest_LTE_EventScreen_logo_PPsMRP9nBy-SLp9y2QQl6w.png",
         "EventFolderName": "Event.FrostyFest2026",
@@ -3949,6 +3940,7 @@
   },
   "AntiCheatConfig": {
     "Class": "AntiCheatConfig_TA",
+    "bReportCheatersThroughPsyNet": "true",
     "LearnMoreURL": "https://www.epicgames.com/help/rocket-league-c-202300000001622/technical-support-c-202300000001679/how-to-enable-easy-anti-cheat-for-rocket-league-a202300000084282"
   },
   "ItemShopNotificationsConfig": {
@@ -17568,6 +17560,66 @@
         "SortPriority": 10
       },
       {
+        "ID": "RocketRivalry_S25_Team1",
+        "Category": "Community_Spotlight",
+        "Text": "Sangre Caliente"
+      },
+      {
+        "ID": "RocketRivalry_S25_Team1_Creator",
+        "Category": "Community_Spotlight_Creator",
+        "Text": "Sangre Caliente"
+      },
+      {
+        "ID": "RocketRivalry_S25_Team2",
+        "Category": "Community_Spotlight",
+        "Text": "No Luck Just Skill"
+      },
+      {
+        "ID": "RocketRivalry_S25_Team2_Creator",
+        "Category": "Community_Spotlight_Creator",
+        "Text": "No Luck Just Skill"
+      },
+      {
+        "ID": "RocketRivalry_S25_Team3",
+        "Category": "Community_Spotlight",
+        "Text": "Future SSL"
+      },
+      {
+        "ID": "RocketRivalry_S25_Team3_Creator",
+        "Category": "Community_Spotlight_Creator",
+        "Text": "Future SSL"
+      },
+      {
+        "ID": "RocketRivalry_S25_Team4",
+        "Category": "Community_Spotlight",
+        "Text": "NA > EU"
+      },
+      {
+        "ID": "RocketRivalry_S25_Team4_Creator",
+        "Category": "Community_Spotlight_Creator",
+        "Text": "NA > EU"
+      },
+      {
+        "ID": "RocketRivalry_S25_Team5",
+        "Category": "Community_Spotlight",
+        "Text": "Lil Step Bro"
+      },
+      {
+        "ID": "RocketRivalry_S25_Team5_Creator",
+        "Category": "Community_Spotlight_Creator",
+        "Text": "Lil Step Bro"
+      },
+      {
+        "ID": "RocketRivalry_S25_Team6",
+        "Category": "Community_Spotlight",
+        "Text": "Too Fast to Read"
+      },
+      {
+        "ID": "RocketRivalry_S25_Team6_Creator",
+        "Category": "Community_Spotlight_Creator",
+        "Text": "Too Fast to Read"
+      },
+      {
         "ID": "I_Am_Rocket_League",
         "Category": "AuraFarmer",
         "Text": "I AM ROCKET LEAGUE {RLShieldLogo}"
@@ -18058,7 +18110,10 @@
       12343,
       12344,
       11906,
-      11907
+      11907,
+      9589,
+      9591,
+      9590
     ],
     "ShopCreditBundlePreviewColorOverrides": [
       {
@@ -22261,12 +22316,32 @@
         "Content": "EKnZko+NXZPZHB8Q/3x3THJDKKJOFybrL/e96tRfg30="
       },
       {
+        "KeyName": "PrimeUpdate61_9D9A3732CE69078797485CD4D9DF55B2",
+        "Content": "q31SNXQq50AYYIf9RoehwPL3irlf0Lma+HEjziJ4SKc="
+      },
+      {
+        "KeyName": "PrimeUpdate61_23B822362CF36CCD0C79852ACC77D4D3",
+        "Content": "i8t9Fr7UTa8uA5Zsio+MznAvClMhLmvXzsu0dgwJTsU="
+      },
+      {
         "KeyName": "PrimeUpdate61_65ECCF62003CEA8E79D5E3F7F93016EF",
         "Content": "q1HXSv9hiS9yoDjoVwQywdF+vWxSv/PFKfpVS7sties="
       },
       {
+        "KeyName": "PrimeUpdate61_43120A2048B06B451F7A961F39FD98D4",
+        "Content": "q9nm2ze3tp2NJomwouowdKkALKuMpTxuHZAWOjXvn3Y="
+      },
+      {
+        "KeyName": "PrimeUpdate61_867AC3895071388AF09E29FEA9C06C24",
+        "Content": "DtPh7LiW/jcFPiwqVSFZqdy3+LwkKwvO1t/X8dVJf70="
+      },
+      {
         "KeyName": "PrimeUpdate61_FD47A7FCEE3748DC1C12691FB9E6E99A",
         "Content": "MoJiIqp4Auw142DDtZXVxWUVfucQH+QNs+i9rnwJbkY="
+      },
+      {
+        "KeyName": "PrimeUpdate61_4DA24A390775FBA5B0D27F1B8843C6F4",
+        "Content": "wZrvcHt0QYbKxwoXV9RyZ9WICS5rdYOwF47HnGB1e3k="
       },
       {
         "KeyName": "PrimeUpdate61_5CD32FE6B814603A3153D474E1CF143D",
@@ -23671,211 +23746,211 @@
         "Package": "Products",
         "Section": "Skin_UniS25Falcons",
         "Key": "Label",
-        "Value": "Falcons (Club Champ)"
+        "Value": "Falcons (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_unis25faze",
         "Key": "Label",
-        "Value": "FaZe Clan (Club Champ)"
+        "Value": "FaZe Clan (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_unis25furia",
         "Key": "Label",
-        "Value": "Furia (Club Champ)"
+        "Value": "Furia (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_unis25fut",
         "Key": "Label",
-        "Value": "FUT Esports (Club Champ)"
+        "Value": "FUT Esports (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_unis25geng",
         "Key": "Label",
-        "Value": "Gen. G (Club Champ)"
+        "Value": "Gen. G (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "Skin_UniS25Gentlemates",
         "Key": "Label",
-        "Value": "Gentle Mates (Club Champ)"
+        "Value": "Gentle Mates (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_unis25karminecorp",
         "Key": "Label",
-        "Value": "Karmine Corp (Club Champ)"
+        "Value": "Karmine Corp (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_unis25kcpioneers",
         "Key": "Label",
-        "Value": "KC Pioneers (Club Champ)"
+        "Value": "KC Pioneers (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_unis25nip",
         "Key": "Label",
-        "Value": "Ninjas in Pyjamas (Club Champ)"
+        "Value": "Ninjas in Pyjamas (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_unis25nrg",
         "Key": "Label",
-        "Value": "NRG (Club Champ)"
+        "Value": "NRG (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_unis25shopifyrebellion",
         "Key": "Label",
-        "Value": "Shopify Rebellion (Club Champ)"
+        "Value": "Shopify Rebellion (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_unis25ssg",
         "Key": "Label",
-        "Value": "Spacestation Gaming (Club Champ)"
+        "Value": "Spacestation Gaming (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_unis25vitality",
         "Key": "Label",
-        "Value": "Team Vitality (Club Champ)"
+        "Value": "Team Vitality (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_unis25wildcard",
         "Key": "Label",
-        "Value": "Wildcard (Club Champ)"
+        "Value": "Wildcard (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_unis25wolves",
         "Key": "Label",
-        "Value": "Wolves Esports (Club Champ)"
+        "Value": "Wolves Esports (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "skin_UniS25ManCity",
         "Key": "Label",
-        "Value": "Manchester City (Club Champ)"
+        "Value": "Manchester City (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "Skin_UniS25TwistedMinds",
         "Key": "Label",
-        "Value": "Twisted Minds (Club Champ)"
+        "Value": "Twisted Minds (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RL_CS25_Falcons",
         "Key": "Label",
-        "Value": "Falcons (Club Champ)"
+        "Value": "Falcons (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RL_CS25_Twisted_Minds",
         "Key": "Label",
-        "Value": "Twisted Minds (Club Champ)"
+        "Value": "Twisted Minds (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "Esportsteam_Wolves",
         "Key": "Label",
-        "Value": "Esports Club Champ"
+        "Value": "Esports Club Championship"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RL_CS25_FaZe",
         "Key": "Label",
-        "Value": "FaZe Clan (Club Champ)"
+        "Value": "FaZe Clan (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RL_CS25_Furia",
         "Key": "Label",
-        "Value": "Furia (Club Champ)"
+        "Value": "Furia (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RL_CS25_KC_Pioneers",
         "Key": "Label",
-        "Value": "KC Pioneers (Club Champ)"
+        "Value": "KC Pioneers (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RL_CS25_ManCity",
         "Key": "Label",
-        "Value": "Manchester City (Club Champ)"
+        "Value": "Manchester City (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RL_CS25_Vitality",
         "Key": "Label",
-        "Value": "Team Vitality (Club Champ)"
+        "Value": "Team Vitality (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RL_CS25_Wildcard",
         "Key": "Label",
-        "Value": "Wildcard (Club Champ)"
+        "Value": "Wildcard (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RL_CS25_Wolves",
         "Key": "Label",
-        "Value": "Wolves Esports (Club Champ)"
+        "Value": "Wolves Esports (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RLCS25_FUT",
         "Key": "Label",
-        "Value": "FUT Esports (Club Champ)"
+        "Value": "FUT Esports (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RLCS25_GenG",
         "Key": "Label",
-        "Value": "Gen. G (Club Champ)"
+        "Value": "Gen. G (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RLCS25_GentleMates",
         "Key": "Label",
-        "Value": "Gentle Mates (Club Champ)"
+        "Value": "Gentle Mates (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RLCS25_KarmineCorp",
         "Key": "Label",
-        "Value": "Karmine Corp (Club Champ)"
+        "Value": "Karmine Corp (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RLCS25_NIP",
         "Key": "Label",
-        "Value": "Ninjas in Pyjamas (Club Champ)"
+        "Value": "Ninjas in Pyjamas (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RLCS25_NRG",
         "Key": "Label",
-        "Value": "NRG (Club Champ)"
+        "Value": "NRG (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RLCS25_ShopifyRebellion",
         "Key": "Label",
-        "Value": "Shopify Rebellion (Club Champ)"
+        "Value": "Shopify Rebellion (Club Championship)"
       },
       {
         "Package": "Products",
         "Section": "PlayerBanner_RLCS25_SSG",
         "Key": "Label",
-        "Value": "Spacestation Gaming (Club Champ)"
+        "Value": "Spacestation Gaming (Club Championship)"
       },
       {
         "Package": "Products",
@@ -23891,9 +23966,111 @@
       },
       {
         "Package": "Products",
+        "Section": "skin_grain_WisdomFinished01",
+        "Key": "Label",
+        "Value": "hololive: Usada Pekora"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_grain_WisdomFinished02",
+        "Key": "Label",
+        "Value": "hololive: Shirakami Fubuki"
+      },
+      {
+        "Package": "Products",
+        "Section": "body_catnapalto",
+        "Key": "Label",
+        "Value": "Ford Focus RS"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_CatnapAltoWisdomFinished01",
+        "Key": "Label",
+        "Value": "hololive: Usada Pekora"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_CatnapAltoWisdomFinished02",
+        "Key": "Label",
+        "Value": "hololive: Shirakami Fubuki"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_octane_WisdomFinished01",
+        "Key": "Label",
+        "Value": "hololive: Usada Pekora"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_octane_WisdomFinished02",
+        "Key": "Label",
+        "Value": "hololive: Shirakami Fubuki"
+      },
+      {
+        "Package": "Products",
+        "Section": "engineaudio_catnapalto",
+        "Key": "Label",
+        "Value": "Ford Focus RS"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_catnapalto01",
+        "Key": "Label",
+        "Value": "Ford Focus RS"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_wisdomfinished01",
+        "Key": "Label",
+        "Value": "hololive"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_catnapalto_flames",
+        "Key": "Label",
+        "Value": "Flames"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_CatnapAlto_Stripes",
+        "Key": "Label",
+        "Value": "Stripes"
+      },
+      {
+        "Package": "Products",
+        "Section": "Skin_CatnapAltoLivery01",
+        "Key": "Label",
+        "Value": "Beast"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_silversun",
+        "Key": "Label",
+        "Value": "CleanFade"
+      },
+      {
+        "Package": "Products",
         "Section": "explosion_fs_inkforest",
         "Key": "Label",
         "Value": "Sumi Bloom"
+      },
+      {
+        "Package": "Products",
+        "Section": "Anthem_S25ItemShop01",
+        "Key": "Label",
+        "Value": "XXV"
+      },
+      {
+        "Package": "Products",
+        "Section": "Anthem_S25ItemShop01",
+        "Key": "Artist",
+        "Value": "Ben Lepper"
+      },
+      {
+        "Package": "Products",
+        "Section": "explosion_hastepatrol01",
+        "Key": "Label",
+        "Value": "Po's Chi"
       },
       {
         "Package": "Products",
@@ -24044,6 +24221,12 @@
         "Section": "hat_s25rankreward09",
         "Key": "Label",
         "Value": "S24 Top 100"
+      },
+      {
+        "Package": "Products",
+        "Section": "body_pixie2",
+        "Key": "Label",
+        "Value": "Team Lightning McQueen"
       },
       {
         "Package": "Products",
@@ -24964,12 +25147,14 @@
         "URL": "https://rl.gg/RLCS"
       },
       {
-        "Image": "https://rl-cdn.psyonix.com/EsportsIcons/RL_U60_HallOfFame_LTE_EventLogo_qewrq.png",
-        "ButtonTitle": "Hall of Fame",
-        "ButtonDescription": "Vote Now",
-        "UTCStartTime": "2026-12-14 17:00:00",
-        "UTCEndTime": "2026-12-18 16:30:00",
-        "URL": "http://rl.gg/hall-of-fame",
+        "Image": "https://rl-cdn.psyonix.com/EsportsIcons/RL_U61_RocketRivalry_InGameButtonMenuBadge1218.png",
+        "Title": "Rocket Rivalry S25",
+        "Description": "Rocket Rivalry S25",
+        "UTCStartTime": "2026-12-18 17:00:00",
+        "UTCEndTime": "2026-12-28 17:00:00",
+        "URL": "http://rl.gg/rocket-rivalry/legends",
+        "ButtonTitle": "Rocket Rivalry",
+        "ButtonDescription": "VIEW STANDINGS",
         "bShowLiveNow": false
       }
     ]
