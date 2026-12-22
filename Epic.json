@@ -18113,7 +18113,9 @@
       11907,
       9589,
       9591,
-      9590
+      9590,
+      13359,
+      13268
     ],
     "ShopCreditBundlePreviewColorOverrides": [
       {
@@ -22320,6 +22322,10 @@
         "Content": "q31SNXQq50AYYIf9RoehwPL3irlf0Lma+HEjziJ4SKc="
       },
       {
+        "KeyName": "PrimeUpdate61_3E48EC118860A3292D69D24744FAA1FE",
+        "Content": "briMg1GFPcs1M8dpLICqLOhppAozakupOHVcHSbykZU="
+      },
+      {
         "KeyName": "PrimeUpdate61_23B822362CF36CCD0C79852ACC77D4D3",
         "Content": "i8t9Fr7UTa8uA5Zsio+MznAvClMhLmvXzsu0dgwJTsU="
       },
@@ -24065,6 +24071,42 @@
         "Section": "Anthem_S25ItemShop01",
         "Key": "Artist",
         "Value": "Ben Lepper"
+      },
+      {
+        "Package": "Products",
+        "Section": "body_swornsymptom",
+        "Key": "Label",
+        "Value": "Cadillac Escalade-V"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_SwornSymptom_livery01",
+        "Key": "Label",
+        "Value": "Tricked"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_SwornSymptom_livery02",
+        "Key": "Label",
+        "Value": "Starmaker"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_swornsymptom01",
+        "Key": "Label",
+        "Value": "Steel Daisy"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_swornsymptom02",
+        "Key": "Label",
+        "Value": "Platinum Daisy"
+      },
+      {
+        "Package": "Products",
+        "Section": "engineaudio_swornsymptom",
+        "Key": "Label",
+        "Value": "Cadillac Escalade-V"
       },
       {
         "Package": "Products",
