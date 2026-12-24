@@ -22322,6 +22322,10 @@
         "Content": "q31SNXQq50AYYIf9RoehwPL3irlf0Lma+HEjziJ4SKc="
       },
       {
+        "KeyName": "PrimeUpdate61_F96986129AB8B1E57BA1FB7ECEF7795A",
+        "Content": "kwG4B+AsViAjena8QXg3fjfRknMBrKX412sci6KDX4A="
+      },
+      {
         "KeyName": "PrimeUpdate61_3E48EC118860A3292D69D24744FAA1FE",
         "Content": "briMg1GFPcs1M8dpLICqLOhppAozakupOHVcHSbykZU="
       },
@@ -24107,6 +24111,42 @@
         "Section": "engineaudio_swornsymptom",
         "Key": "Label",
         "Value": "Cadillac Escalade-V"
+      },
+      {
+        "Package": "Products",
+        "Section": "body_embercrow",
+        "Key": "Label",
+        "Value": "Ferrari FXX-K EVO"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_embercrow01",
+        "Key": "Label",
+        "Value": "Ferrari FXX-K EVO"
+      },
+      {
+        "Package": "Products",
+        "Section": "engineaudio_embercrow",
+        "Key": "Label",
+        "Value": "Ferrari FXX-K EVO"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_EmberCrowLivery01",
+        "Key": "Label",
+        "Value": "Heated"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_EmberCrowLivery02",
+        "Key": "Label",
+        "Value": "Crystalized"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_EmberCrowLivery03",
+        "Key": "Label",
+        "Value": "Jeweled"
       },
       {
         "Package": "Products",
