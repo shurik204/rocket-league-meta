@@ -6934,6 +6934,14 @@
       {
         "Name": "CaseyGibson_NaughtyList",
         "ExternalUrl": "https://open.spotify.com/track/7miLRnUXqThV17HXRqfzxP"
+      },
+      {
+        "Name": "ALIBI_SlaptheHalls_RLedit",
+        "ExternalUrl": "https://open.spotify.com/track/1wyzdObszSHBtczAa4qMey"
+      },
+      {
+        "Name": "ALIBI_SlaptheHalls",
+        "ExternalUrl": "https://open.spotify.com/track/1wyzdObszSHBtczAa4qMey"
       }
     ]
   },
@@ -7906,7 +7914,9 @@
       "Anthem_S23ItemShop.Anthem_S23ItemShop_MVP",
       "Anthem_Primate_Booyah.Anthem_Primate_Booyah_MVP",
       "Anthem_SPORTMODE_BACKSPIN.Anthem_SPORTMODE_BACKSPIN_MVP",
-      "Anthem_seanpitaro_mirrors.Anthem_seanpitaro_mirrors_MVP"
+      "Anthem_seanpitaro_mirrors.Anthem_seanpitaro_mirrors_MVP",
+      "MX_OST_Season25.ALIBI_SlaptheHalls",
+      "MX_OST_Season25.ALIBI_SlaptheHalls_RLedit"
     ]
   },
   "MusicThemeConfig": {
@@ -7914,11 +7924,11 @@
     "Theme": {
       "TitleTracks": [
         {
-          "Track": "AkSoundCue'MX_OST_Season25.CaseyGibson_NaughtyList_RLedit'",
-          "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.CaseyGibson_NaughtyList'"
+          "Track": "AkSoundCue'MX_OST_Season25.ALIBI_SlaptheHalls_RLedit'",
+          "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.ALIBI_SlaptheHalls'"
         }
       ],
-      "NeverPlayInFirstTracklist": "AkSoundCue'MX_OST_Season25.CaseyGibson_NaughtyList'",
+      "NeverPlayInFirstTracklist": "AkSoundCue'MX_OST_Season25.ALIBI_SlaptheHalls'",
       "DefaultIcon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.Duumu_Blinded'",
       "KonamiCode": {
         "Track": "AkSoundCue'MX_MainMenu.MX_AdamBurgess_SARPBCTheme'",
@@ -7933,6 +7943,10 @@
             {
               "Track": "AkSoundCue'MX_OST_Season25.CaseyGibson_NaughtyList'",
               "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.CaseyGibson_NaughtyList'"
+            },
+            {
+              "Track": "AkSoundCue'MX_OST_Season25.ALIBI_SlaptheHalls'",
+              "Icon": "Texture2D'UI_MusicPlaylistThumbs.ArtistSingles.ALIBI_SlaptheHalls'"
             }
           ]
         },
@@ -22364,6 +22378,14 @@
       {
         "KeyName": "PrimeUpdate61_8B543A0583D85DDB54EDD000C763D97A",
         "Content": "sYQfnLfcbkBhFoOr/qdoGjDOL8wqblJ46fVetvGlBdg="
+      },
+      {
+        "KeyName": "PrimeUpdate61_6F1B7CA9D320BA2E35BF36959AF08790",
+        "Content": "5zRAzEtah15f6b/y95q0WLLVGzxSJOYAK8LZgxl9FIM="
+      },
+      {
+        "KeyName": "PrimeUpdate61_D742DFFABD9F77BEAFF7DCD47521E569",
+        "Content": "E4/mAeta5Cr5+iNAKCtWUv8faUGi8fc/vaOQHM/fuFE="
       }
     ]
   },
@@ -24427,6 +24449,30 @@
         "Section": "MusicArtist",
         "Key": "CaseyGibson_NaughtyList_RLedit",
         "Value": "Casey Gibson"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicTitle",
+        "Key": "ALIBI_SlaptheHalls",
+        "Value": "Slap the Halls"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicArtist",
+        "Key": "ALIBI_SlaptheHalls",
+        "Value": "ALIBI"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicTitle",
+        "Key": "ALIBI_SlaptheHalls_RLedit",
+        "Value": "Slap the Halls"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "MusicArtist",
+        "Key": "ALIBI_SlaptheHalls_RLedit",
+        "Value": "ALIBI"
       },
       {
         "Package": "Products",
