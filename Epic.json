@@ -22360,8 +22360,16 @@
         "Content": "q9nm2ze3tp2NJomwouowdKkALKuMpTxuHZAWOjXvn3Y="
       },
       {
+        "KeyName": "PrimeUpdate61_48D83DCC92673361C37B55D6B311F824",
+        "Content": "e9GHEk0skMk2pEyNUpGmY6BAV0XXuEP870RagbG1aJ4="
+      },
+      {
         "KeyName": "PrimeUpdate61_867AC3895071388AF09E29FEA9C06C24",
         "Content": "DtPh7LiW/jcFPiwqVSFZqdy3+LwkKwvO1t/X8dVJf70="
+      },
+      {
+        "KeyName": "PrimeUpdate61_BD4E045CE7F6CAE2DF4F151FEA5FB2F1",
+        "Content": "fS4aJnSMrc+GYCvbN+URXJhN+kNIrgqp7+h+SfnBpxA="
       },
       {
         "KeyName": "PrimeUpdate61_FD47A7FCEE3748DC1C12691FB9E6E99A",
@@ -24092,6 +24100,12 @@
       },
       {
         "Package": "Products",
+        "Section": "boost_FancyPrism",
+        "Key": "Label",
+        "Value": "Infinite Glory"
+      },
+      {
+        "Package": "Products",
         "Section": "Anthem_S25ItemShop01",
         "Key": "Label",
         "Value": "XXV"
@@ -24101,6 +24115,18 @@
         "Section": "Anthem_S25ItemShop01",
         "Key": "Artist",
         "Value": "Ben Lepper"
+      },
+      {
+        "Package": "Products",
+        "Section": "Anthem_Lilygarden_Gift",
+        "Key": "Label",
+        "Value": "Gift"
+      },
+      {
+        "Package": "Products",
+        "Section": "Anthem_Lilygarden_Gift",
+        "Key": "Artist",
+        "Value": "Lilygarden"
       },
       {
         "Package": "Products",
