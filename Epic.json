@@ -3906,6 +3906,15 @@
         "EventFolderName": "Event.S25Legends1",
         "Subtitle": "LEGENDS",
         "Description": "The first part of the Legends LTE is here! Complete Challenges to earn new Legendary Collection Drops and get ready for two more stages of Challenges and rewards throughout Season 25!"
+      },
+      {
+        "StartTime": 1798416000,
+        "EndTime": 1800464400,
+        "BackgroundImageURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/LotR/LotR-LTE_EventScreen_U-QfGw_xtrrEyvtQpj5Vjg.jpg",
+        "BackgroundLogoURL": "https://rl-cdn.psyonix.com/SpecialEvent/Images/LotR/LotR-LTE_EventScreen_Logo_LL3I358Fc0TmLXB6u-7kVw.png",
+        "EventFolderName": "Event.LOTR2027",
+        "Subtitle": "THE LORD OF THE RINGS",
+        "Description": "The Eye of Sauron is watching! Wield the power of The One Ring Decal and Eye of Sauron Goal Explosion from the Item Shop, and complete event Challenges to earn themed rewards!"
       }
     ]
   },
@@ -17472,6 +17481,10 @@
         "Text": "HIMOTHY"
       },
       {
+        "ID": "Return_of_the_King",
+        "Text": "RETURN OF THE KING"
+      },
+      {
         "ID": "RP_S25_FreeTitle01",
         "Text": "Mythical"
       },
@@ -22332,6 +22345,10 @@
         "Content": "EKnZko+NXZPZHB8Q/3x3THJDKKJOFybrL/e96tRfg30="
       },
       {
+        "KeyName": "PrimeUpdate61_124193B4CFAD1BC1DE93CEA89B231A11",
+        "Content": "HvNZ/WIWZq2A5Bon6GPWo1vhA3ib/LdkjzH9puscjhs="
+      },
+      {
         "KeyName": "PrimeUpdate61_9D9A3732CE69078797485CD4D9DF55B2",
         "Content": "q31SNXQq50AYYIf9RoehwPL3irlf0Lma+HEjziJ4SKc="
       },
@@ -23788,6 +23805,48 @@
       },
       {
         "Package": "Products",
+        "Section": "boost_sierramedium01",
+        "Key": "Label",
+        "Value": "The Balrog"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_unisierramediumlte01",
+        "Key": "Label",
+        "Value": "The One Ring"
+      },
+      {
+        "Package": "Products",
+        "Section": "crateunlocked_sierramedium",
+        "Key": "Label",
+        "Value": "Lembas Crate"
+      },
+      {
+        "Package": "Products",
+        "Section": "explosion_sierramedium01",
+        "Key": "Label",
+        "Value": "Eye of Sauron"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_sierramediumlte01",
+        "Key": "Label",
+        "Value": "The One Ring"
+      },
+      {
+        "Package": "Products",
+        "Section": "hat_sierramediumlte02",
+        "Key": "Label",
+        "Value": "The Witch King"
+      },
+      {
+        "Package": "Products",
+        "Section": "wheel_sierramediumlte01",
+        "Key": "Label",
+        "Value": "Wheel of Lothlórien"
+      },
+      {
+        "Package": "Products",
         "Section": "Skin_UniS25Falcons",
         "Key": "Label",
         "Value": "Falcons (Club Championship)"
@@ -24451,6 +24510,12 @@
         "Section": "ProductSeries",
         "Key": "Series10917",
         "Value": "Legendary Collection III"
+      },
+      {
+        "Package": "TAGame",
+        "Section": "ProductSeries",
+        "Key": "Series10914",
+        "Value": "Lembas Crate"
       },
       {
         "Package": "TAGame",
