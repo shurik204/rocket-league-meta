@@ -22365,6 +22365,10 @@
         "Content": "briMg1GFPcs1M8dpLICqLOhppAozakupOHVcHSbykZU="
       },
       {
+        "KeyName": "PrimeUpdate61_24B41971FC7A72CEC6E145D0F5C4D6D9",
+        "Content": "lb34Fdd158ztDG9VieNh9RWF2QYa9ZQUH/IkoRkFVpQ="
+      },
+      {
         "KeyName": "PrimeUpdate61_23B822362CF36CCD0C79852ACC77D4D3",
         "Content": "i8t9Fr7UTa8uA5Zsio+MznAvClMhLmvXzsu0dgwJTsU="
       },
@@ -24406,6 +24410,18 @@
         "Section": "wheel_totakapsp",
         "Key": "Label",
         "Value": "Nipper G+W"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_MSG_Livery01",
+        "Key": "Label",
+        "Value": "Resistor"
+      },
+      {
+        "Package": "Products",
+        "Section": "skin_MSG_Livery02",
+        "Key": "Label",
+        "Value": "Apex Rider"
       },
       {
         "Package": "Products",
